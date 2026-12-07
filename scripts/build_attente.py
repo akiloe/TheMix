@@ -69,12 +69,12 @@ html = f"""<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Mix</title>
-<meta name="description" content="Le site arrive mi-novembre.">
+<meta name="description" content="Le site arrive mi-décembre.">
 <meta name="robots" content="noindex">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#E5E5E5">
 <meta property="og:title" content="The Mix">
-<meta property="og:description" content="Le site arrive mi-novembre.">
+<meta property="og:description" content="Le site arrive mi-décembre.">
 <meta property="og:locale" content="fr_FR">
 <link rel="icon" type="image/png" href="data:image/png;base64,{logo}">
 <style>
@@ -140,7 +140,7 @@ dialog::backdrop{{background:rgba(13,13,13,.55)}}
 <body>
 <main>
   <img class="logo" src="data:image/png;base64,{logo}" alt="The Mix" width="669" height="455">
-  <h1>Le site arrive <span class="nw"><span class="pill">mi-novembre</span>.</span></h1>
+  <h1>Le site arrive <span class="nw"><span class="pill">mi-décembre</span>.</span></h1>
   <a class="cta" href="{NEWSLETTER_URL}" aria-haspopup="dialog">
     <span class="net">Newsletter</span><span class="handle">Je m'inscris</span></a>
   <nav aria-label="Réseaux sociaux">
