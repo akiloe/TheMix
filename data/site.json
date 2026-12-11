@@ -149,6 +149,708 @@
     "liste": [
       {
         "a_valider": true,
+        "slug": "les-coulisses-de-flower-in-a-hurricane",
+        "rubrique": "Les coulisses de…",
+        "titre": "Les coulisses de « Flower in a Hurricane »",
+        "titre_pill": "Hurricane",
+        "date": "2026-12-07",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "Le thème de GTA VI réunit Justice, Tame Impala, SZA et King Gizzard & the Lizard Wizard. Derrière ce casting improbable : une commande sans concurrent, six jams façon T. Rex, un riff trop blues et une guitare qui n’en est pas une.",
+        "image": "coulisses-flower-pochette.webp",
+        "image_alt": "La pochette de « Flower in a Hurricane » : le chiffre VI en lettres néon rose et violet",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "Une commande sans concurrent"
+          },
+          {
+            "type": "p",
+            "texte": "Rockstar a contacté Justice plusieurs années avant la sortie du jeu, quand le scénario était déjà bien avancé. C’est Ivan Pavlovich, le directeur de la musique de Rockstar, qui a fait la demande, et Xavier de Rosnay l’assure à Tsugi : aucun autre compositeur n’a été approché."
+          },
+          {
+            "type": "p",
+            "texte": "Ce qui a convaincu le duo, c’est que Rockstar connaissait tout son catalogue, pas seulement les tubes. Pavlovich visait surtout l’époque de l’album « Audio, Video, Disco » (2011). Rockstar voulait le côté rock du duo, pas la French Touch : plusieurs fois, le studio a jugé un morceau trop dansant."
+          },
+          {
+            "type": "image",
+            "fichier": "coulisses-flower-justice.webp",
+            "alt": "Justice en concert, derrière leurs machines, en noir et blanc",
+            "legende": "Justice en concert, en 2017.",
+            "credit": "Photo : Krists Luhaers, CC BY 2.0, via Wikimedia Commons, recadrée.",
+            "lien": "https://commons.wikimedia.org/wiki/File:RF_2806_Justice_Krists_Luhaers-16_(35520092001)_(cropped).jpg"
+          },
+          {
+            "type": "p",
+            "texte": "Avant de dire oui, Justice a discuté plusieurs semaines. La peur du duo : se rendre compte au bout d’un an et demi qu’il n’y arriverait pas. Seule consigne de Rockstar : que ce soit fun. Simple à dire, dur à tenir, selon de Rosnay. Pour le reste, liberté totale."
+          },
+          {
+            "type": "p",
+            "texte": "Détail qui en dit long : les fondateurs de Rockstar, les frères Houser, sont anglais. Pour de Rosnay, ils ont la même Amérique fantasmée, vue d’Europe, que Justice."
+          },
+          {
+            "type": "h2",
+            "texte": "Une semaine à regarder jouer"
+          },
+          {
+            "type": "p",
+            "texte": "Pour comprendre le jeu, Justice a passé une semaine à New York, de 9 h à 19 h, à regarder des gens jouer. Rockstar leur a montré les cinématiques, l’histoire de Lucia et Jason, et toutes les façons de mener une mission."
+          },
+          {
+            "type": "image",
+            "fichier": "coulisses-flower-gta-vi.webp",
+            "alt": "Jason et Lucia, les deux héros de GTA VI, adossés à une voiture",
+            "legende": "Jason et Lucia, dans la bande-annonce de lancement de GTA VI.",
+            "credit": "Image : Rockstar Games."
+          },
+          {
+            "type": "p",
+            "texte": "Méthode : écrire de longues séquences, les intégrer tout de suite dans le jeu, vérifier qu’elles marchent, puis passer à la suivante. Comme le scénario changeait souvent, le duo a refait le tour du jeu plusieurs fois. Au total, plus de trois heures et demie de musique."
+          },
+          {
+            "type": "h2",
+            "texte": "Six jams façon T. Rex"
+          },
+          {
+            "type": "p",
+            "texte": "Pour certaines séquences, Justice voulait du rock joué par un vrai groupe. En 2024, le duo contacte King Gizzard & the Lizard Wizard, un groupe qu’il voulait faire jouer depuis des années. Les Australiens envoient six morceaux. Leur chanteur, Stu Mackenzie, les compare à du T. Rex : harmonica partout, percussions à la main, glissandos de piano."
+          },
+          {
+            "type": "image",
+            "fichier": "coulisses-flower-king-gizzard.webp",
+            "alt": "Le batteur de King Gizzard & the Lizard Wizard sur scène, devant un écran coloré",
+            "legende": "King Gizzard & the Lizard Wizard en concert.",
+            "credit": "Photo : Bruce from Sydney, Australia, CC BY 2.0, via Wikimedia Commons, recadrée.",
+            "lien": "https://commons.wikimedia.org/wiki/File:King_Gizzard_%26_The_LIzard_Wizard_(45669988235).jpg"
+          },
+          {
+            "type": "p",
+            "texte": "C’est dans ces jams que naît le riff d’ouverture. Les six membres du groupe sont d’ailleurs crédités parmi les onze auteurs du titre."
+          },
+          {
+            "type": "h2",
+            "texte": "Trop blues pour Vice City"
+          },
+          {
+            "type": "p",
+            "texte": "La première version garde le riff tel quel, mais sonne beaucoup plus blues, presque 1969. Sur la séquence du jeu, ça ne marche pas : il faut quelque chose de plus flashy."
+          },
+          {
+            "type": "p",
+            "texte": "Gaspard Augé et Xavier de Rosnay rejouent alors le riff au synthé, envoient le son dans un ampli de guitare et ajoutent un phaser. En réécoutant, ils pensent tout de suite à « Money for Nothing » de Dire Straits. « Ça brillait », résume de Rosnay. Le morceau vient de sauter de 1969 à 1984."
+          },
+          {
+            "type": "p",
+            "texte": "Pourtant, Justice jure n’avoir jamais cherché à faire un morceau années 80. Sur BBC Radio 1, Augé explique que les sons sont futuristes : ce qu’on prend pour une guitare est un synthé, parce qu’aucune vraie guitare n’a ce son aussi « phasé »."
+          },
+          {
+            "type": "h2",
+            "texte": "Deux voix et une cerise"
+          },
+          {
+            "type": "p",
+            "texte": "Sur ce riff, Kevin Parker (Tame Impala) et SZA se partagent le chant. Parker ne fait pas que chanter : il coproduit le titre avec Justice et il est crédité à la guitare. Lui et Justice se connaissent : leur « Neverender » a gagné en 2025 le Grammy du meilleur enregistrement dance/électronique. Autre habituée : Sarah Aarons, coautrice du titre, avait déjà écrit « Dracula » avec Parker."
+          },
+          {
+            "type": "image",
+            "fichier": "coulisses-flower-kevin-parker.webp",
+            "alt": "Kevin Parker sur scène, le poing levé",
+            "legende": "Kevin Parker (Tame Impala), en 2019.",
+            "credit": "Photo : Raph_PH, CC BY 2.0, via Wikimedia Commons, recadrée.",
+            "lien": "https://commons.wikimedia.org/wiki/File:Tame_Impala_at_Flow_Festival_Helsinki_Aug_10_2019_-19_(cropped).jpg"
+          },
+          {
+            "type": "image",
+            "fichier": "coulisses-flower-sza.webp",
+            "alt": "SZA chante au micro sur scène",
+            "legende": "SZA, en 2017.",
+            "credit": "Photo : Erin Cazes, The Come Up Show, CC BY 2.0, via Wikimedia Commons, recadrée.",
+            "lien": "https://commons.wikimedia.org/wiki/File:SZA_CTRL_Tour_Toronto_2017_8_(cropped).jpg"
+          },
+          {
+            "type": "p",
+            "texte": "Sur le papier, le mélange n’était pas évident, et Justice lui-même n’y croyait pas trop. Tame Impala et King Gizzard partagent des racines rock psychédélique ; SZA vient d’un tout autre univers. Pour Augé, elle est la cerise sur le gâteau. Le tout s’est fait pas à pas, naturellement, jusqu’à ce que le duo réalise qu’il avait un disque avec les trois."
+          },
+          {
+            "type": "p",
+            "texte": "Le titre, lui, raconte le couple du jeu : une fleur qui tient debout dans l’ouragan, comme Lucia et Jason pris dans une conspiration criminelle."
+          },
+          {
+            "type": "h2",
+            "texte": "Trois minutes pour résumer GTA"
+          },
+          {
+            "type": "p",
+            "texte": "Quand Rockstar a entendu une première démo, le verdict est tombé vite : selon le studio, le morceau « condense vraiment l’esprit de GTA en trois minutes ». Il devient le thème officiel du jeu et sort le 15 octobre 2026, avec la bande-annonce de lancement et l’annonce de Justice comme compositeur."
+          },
+          {
+            "type": "p",
+            "texte": "Ce n’est pas la première fois que Justice croise la série : « Waters of Nazareth » passait déjà dans GTA IV, et « Stress » dans GTA Online."
+          },
+          {
+            "type": "h2",
+            "texte": "Un tube mondial"
+          },
+          {
+            "type": "p",
+            "texte": "Dans la foulée de la sortie du jeu, le 19 novembre, le titre devient n° 1 mondial sur Spotify. Ironie : King Gizzard avait retiré sa musique de Spotify en juillet 2025, pour protester contre les investissements de son patron d’alors, Daniel Ek, dans une entreprise de technologie militaire."
+          },
+          {
+            "type": "p",
+            "texte": "En France, il prend la tête du Top Singles du SNEP (semaine 48, classement du 27 novembre), avec plus de 3,6 millions d’équivalents streams en une semaine. Au Royaume-Uni, c’est le plus gros succès de Justice en vingt ans : 3e place du classement officiel. Aux États-Unis, il entre à la 62e place du Billboard Hot 100 : la toute première entrée de King Gizzard dans ce classement."
+          },
+          {
+            "type": "p",
+            "texte": "Et ce sera sans doute un coup unique. À Rockyrama, le duo confie avoir pensé dès le début que ce serait sa première et sa dernière musique de jeu vidéo. Le score complet sort le 11 décembre chez Because Music, Ed Banger et Rockstar Games."
+          },
+          {
+            "type": "h2",
+            "texte": "Qui a fait quoi"
+          },
+          {
+            "type": "p",
+            "texte": "Production : Justice (Gaspard Augé, Xavier de Rosnay) et Kevin Parker."
+          },
+          {
+            "type": "p",
+            "texte": "Chant : Kevin Parker et SZA ; guitare : Kevin Parker."
+          },
+          {
+            "type": "p",
+            "texte": "Écriture : 11 auteurs : Gaspard Augé, Xavier de Rosnay, Kevin Parker, SZA (Solána Rowe), Sarah Aarons et les six membres de King Gizzard (Stu Mackenzie, Joey Walker, Ambrose Kenny-Smith, Cook Craig, crédité Nicholas Craig, Lucas Harwood, Michael Cavanagh)."
+          },
+          {
+            "type": "p",
+            "texte": "Enregistrement : Gaspard Augé, Xavier de Rosnay, Kevin Parker et Hector Castro."
+          },
+          {
+            "type": "p",
+            "texte": "Mixage : Eric J. Dubowsky, assisté de Mendy Stein."
+          },
+          {
+            "type": "p",
+            "texte": "Mastering : Matt Colton."
+          }
+        ],
+        "credits": [
+          "Sources : Tsugi (interview de Xavier de Rosnay, 27 novembre 2026), AFP (interview de Justice, 26 novembre 2026), BBC Radio 1 (via GTA Intel et GameSpot), Songfacts, New Music Magazine, Miami New Times, KGLW.net, Music Week, Official Charts, Wikipédia, le SNEP, MusicRadar (d’après Rockyrama), The Music Universe, Variety Australia.",
+          "Pochette : Take-Two Interactive Software / Rockstar Games / Because Music, recadrée. Image du jeu : Rockstar Games.",
+          "Photos : Krists Luhaers, Bruce from Sydney, Raph_PH, Erin Cazes pour The Come Up Show (CC BY 2.0, via Wikimedia Commons), recadrées."
+        ],
+        "image_note": "Texte validé par Akil le 03/12/2026 (fiche Notion de l’article long), repris tel quel. Pochette recadrée en 1080 × 720. Renvoi vers l’article court sur le riff à ajouter quand il sera publié."
+      },
+      {
+        "a_valider": true,
+        "slug": "orelsan-un-record-a-bercy",
+        "rubrique": "Actu",
+        "titre": "Orelsan : un record à Bercy",
+        "titre_pill": "Bercy",
+        "date": "2026-12-07",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "Orelsan ouvre ce mercredi la plus longue série de concerts qu’un rappeur ait jamais faite à Bercy : 15 soirs, jusqu’au 28 décembre. Quatre ans après les cinq dates de la tournée Civilisation, il revient finir à Paris une tournée commencée à Caen en janvier.",
+        "image": "orelsan-bercy-concert.webp",
+        "image_alt": "Orelsan sur scène, micro à la main, le bras tendu",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "Une série record"
+          },
+          {
+            "type": "p",
+            "texte": "Du 9 au 28 décembre, Orelsan referme sa tournée avec quinze concerts à l’Accor Arena. Il en avait d’abord annoncé dix, vendus en un rien de temps, puis il en a ajouté cinq. Aucun rappeur n’avait encore joué aussi souvent dans cette salle."
+          },
+          {
+            "type": "image",
+            "fichier": "orelsan-bercy-public.webp",
+            "alt": "Orelsan sur scène devant une salle pleine, sous les projecteurs",
+            "legende": "",
+            "credit": "Photo : [photographe à renseigner]."
+          },
+          {
+            "type": "h2",
+            "texte": "De 5 à 15 soirs"
+          },
+          {
+            "type": "p",
+            "texte": "Tournée Civilisation, mars 2022 : 5 soirs. Annonce de septembre 2025 : 10 soirs. Décembre 2026, après les ajouts : 15 soirs."
+          },
+          {
+            "type": "p",
+            "texte": "La tournée a commencé en janvier au Zénith de Caen, sa ville. Elle se termine à Paris, quatre ans après ses cinq soirs de 2022."
+          },
+          {
+            "type": "h2",
+            "texte": "Les chiffres"
+          },
+          {
+            "type": "p",
+            "texte": "À l’ouverture de la billetterie, plus de 300 000 places sont parties en 24 heures. L’album « La fuite en avant », sorti le 7 novembre 2025, a dépassé les 150 000 ventes. Et pour ceux qui n’ont pas de place, un des concerts de Bercy sera diffusé en direct sur France 4."
+          },
+          {
+            "type": "image",
+            "fichier": "orelsan-la-fuite-en-avant.webp",
+            "alt": "La pochette de l’album « La fuite en avant »",
+            "legende": "« La fuite en avant », sorti le 7 novembre 2025.",
+            "credit": "Pochette : [crédit à renseigner]."
+          }
+        ],
+        "credits": [
+          "Sources : Just Music (3 décembre 2026), Infoconcert, Sortiraparis, Purebreak.",
+          "Photos et pochette : [crédits à renseigner]."
+        ],
+        "image_note": "Texte repris des slides et de la légende du post du 07/12/2026 (question finale et @ retirés). Photos fournies par Anis, auteur et licence à compléter avant le lancement."
+      },
+      {
+        "a_valider": true,
+        "slug": "laylow-qu-est-ce-qu-il-s-est-passe",
+        "rubrique": "Actu",
+        "titre": "Laylow : qu’est-ce qu’il s’est passé ?",
+        "titre_pill": "passé",
+        "date": "2026-12-08",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "Cinq ans d’attente, un live de 40 minutes en un seul plan, et un album qui part vers le rock. Sur INTENSE, Laylow reprend « Wonderwall » d’Oasis, confie 8 titres au mastering d’Anthony Kilhoffer, qui a travaillé avec Kanye West, et termine sur Nietzsche.",
+        "image": "laylow-intense-ouverture.webp",
+        "image_alt": "Gros plan : des grillz en or et une chaîne autour du cou",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "Cinq ans de silence"
+          },
+          {
+            "type": "p",
+            "texte": "Depuis « L’Étrange Histoire de Mr. Anderson », son premier album numéro un, Laylow n’avait rien sorti. Annoncé le 16 novembre, INTENSE fait plus de 7 millions de vues en 24 heures, puis l’album cumule 3,2 millions d’écoutes le jour de sa sortie."
+          },
+          {
+            "type": "image",
+            "fichier": "laylow-pochette-mr-anderson.webp",
+            "alt": "La pochette de « L’Étrange Histoire de Mr. Anderson »",
+            "legende": "« L’Étrange Histoire de Mr. Anderson » (2021).",
+            "credit": "Pochette : [crédit à renseigner]."
+          },
+          {
+            "type": "image",
+            "fichier": "laylow-pochette-intense.webp",
+            "alt": "La pochette d’« INTENSE »",
+            "legende": "« INTENSE » (4 décembre 2026).",
+            "credit": "Pochette : photo d’Osman Mercan."
+          },
+          {
+            "type": "h2",
+            "texte": "40 minutes intenses"
+          },
+          {
+            "type": "p",
+            "texte": "La veille de la sortie, Laylow joue cinq inédits en un seul plan-séquence, dans une ville imaginaire construite dans un hangar de Saint-Denis. Plus de 85 000 personnes regardent sur Twitch, et aucun replay officiel complet n’a été mis en ligne."
+          },
+          {
+            "type": "image",
+            "fichier": "laylow-intense-decor.webp",
+            "alt": "Laylow debout entre de grandes enceintes, dans un décor sombre",
+            "legende": "",
+            "credit": "Photo : [photographe à renseigner]."
+          },
+          {
+            "type": "h2",
+            "texte": "Un virage rock"
+          },
+          {
+            "type": "p",
+            "texte": "Enregistré dans une vingtaine de pays et produit surtout par Loubenski et Mingo, l’album part vers les guitares saturées. Sur « </3 », Laylow reprend même la mélodie de « Wonderwall » d’Oasis dans le refrain."
+          },
+          {
+            "type": "image",
+            "fichier": "laylow-intense-tournage.webp",
+            "alt": "Un cadreur, caméra à l’épaule, marche sur un terrain sableux",
+            "legende": "",
+            "credit": "Photo : Osman Mercan."
+          },
+          {
+            "type": "h2",
+            "texte": "Un ingé de Kanye au mastering"
+          },
+          {
+            "type": "p",
+            "texte": "8 des 18 titres sont masterisés par Anthony Kilhoffer, ingénieur américain qui a travaillé avec Kanye West, Travis Scott et Kid Cudi. Parmi eux : « INTENSE », « MEGASTAR » et « </3 »."
+          },
+          {
+            "type": "image",
+            "fichier": "laylow-anthony-kilhoffer.webp",
+            "alt": "Anthony Kilhoffer en studio, devant une console",
+            "legende": "Anthony Kilhoffer.",
+            "credit": "Photo : [photographe à renseigner]."
+          },
+          {
+            "type": "h2",
+            "texte": "Un seul rappeur français"
+          },
+          {
+            "type": "p",
+            "texte": "Sur « Mr. Anderson », il y avait Damso, Hamza et Nekfeu. Cette fois, seul TH rappe en français."
+          },
+          {
+            "type": "p",
+            "texte": "Les invités : FKA twigs (« SIGN »), Beenie Man (« WATA »), Blackhaine (« NO DESTINATION »), TH (« MEGASTAR ») et Snuggle (« LE COMMUN DES MORTELS »)."
+          },
+          {
+            "type": "h2",
+            "texte": "Les clins d’œil"
+          },
+          {
+            "type": "p",
+            "texte": "« MERCY » écrit sur son torse renvoie à son premier EP solo, sorti en 2016. Et le dernier titre, « Le chameau, le lion et l’enfant », reprend une image de Nietzsche : le chameau porte ce qu’on lui impose, le lion dit non, l’enfant crée à nouveau."
+          },
+          {
+            "type": "h2",
+            "texte": "Derrière la pochette"
+          },
+          {
+            "type": "p",
+            "texte": "La pochette est une vraie photo, signée Osman Mercan. Lumière : Shane Woodward. Stylisme : Jordan Curti. Tirage et retouche : Ilyes Griyeb. Production : Makina et 29Studio."
+          },
+          {
+            "type": "image",
+            "fichier": "laylow-intense-tirages.webp",
+            "alt": "Des tirages de la pochette accrochés au mur d’un atelier",
+            "legende": "",
+            "credit": "Photo : Osman Mercan."
+          }
+        ],
+        "credits": [
+          "Sources : Sony Music France, GQ, Rap2France, Le Monde, Billboard France, crédits Qobuz de l’album, biographie Qobuz, L’Éclaireur Fnac, Wikipédia, Instagram @chiko.manos (crédits de la pochette).",
+          "Photos : Osman Mercan (pochette d’« INTENSE » et coulisses) ; autres photos et pochette de « Mr. Anderson » : [crédits à renseigner]."
+        ],
+        "image_note": "Texte repris des slides V5 et de la légende du post du 08/12/2026 (@ retiré). Plateforme des 3,2 millions d’écoutes encore à préciser (fiche Notion). Photos des invités non reprises (photographes inconnus)."
+      },
+      {
+        "a_valider": true,
+        "slug": "suno-encore-attaque-en-justice",
+        "rubrique": "Actu",
+        "titre": "Suno encore attaqué en justice",
+        "titre_pill": "justice",
+        "date": "2026-12-09",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "Après la GEMA en Allemagne, c’est au tour des Britanniques de la PRS de s’attaquer à Suno, devant la justice danoise. Et le dossier contient une vraie comparaison musicale entre « Take On Me » et un morceau généré par l’IA.",
+        "image": "suno-a-ha.webp",
+        "image_alt": "Les trois membres d’a-ha, en noir et blanc",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "Les Britanniques s’en mêlent"
+          },
+          {
+            "type": "p",
+            "texte": "La PRS, qui gère les droits des auteurs britanniques, rejoint la plainte de Koda, son équivalent danois, contre Suno. L’affaire est jugée par la Haute Cour de l’Est du Danemark. Elle reproche à Suno d’avoir entraîné son IA sur des œuvres protégées, sans autorisation ni paiement."
+          },
+          {
+            "type": "h2",
+            "texte": "Les morceaux du dossier"
+          },
+          {
+            "type": "p",
+            "texte": "Quatre tubes servent d’exemples dans la plainte : « Take On Me » (a-ha), « Fix You » (Coldplay), « Wonderwall » (Oasis) et « Last Christmas » (Wham!)."
+          },
+          {
+            "type": "h2",
+            "texte": "Une preuve musicale"
+          },
+          {
+            "type": "p",
+            "texte": "Le dossier ne repose pas que sur le droit. Une expertise musicologique compare « Take On Me » à un morceau généré par Suno, note par note et rythme par rythme."
+          },
+          {
+            "type": "image",
+            "fichier": "suno-studio.webp",
+            "alt": "L’interface de Suno Studio : des pistes colorées dans une timeline",
+            "legende": "Suno Studio.",
+            "credit": "Capture : Suno."
+          },
+          {
+            "type": "h2",
+            "texte": "Suno face à l’Europe"
+          },
+          {
+            "type": "p",
+            "texte": "Juillet 2026 : à Munich, la justice donne en grande partie raison à la GEMA contre Suno. La décision n’est pas définitive."
+          },
+          {
+            "type": "p",
+            "texte": "27 novembre : l’Allemagne propose que les IA paient les ayants droit à chaque génération."
+          },
+          {
+            "type": "p",
+            "texte": "3 décembre : la PRS rejoint la plainte au Danemark."
+          },
+          {
+            "type": "h2",
+            "texte": "Et pourtant, Suno lève"
+          },
+          {
+            "type": "p",
+            "texte": "Les procès s’accumulent, mais les investisseurs continuent de suivre. Valeur de Suno : 0,5 milliard de dollars en 2024, 2,45 milliards en novembre 2025, 5,4 milliards en juin 2026."
+          },
+          {
+            "type": "p",
+            "texte": "En juin, Suno a levé 400 millions de dollars. Sa valeur a plus que doublé en six mois."
+          }
+        ],
+        "credits": [
+          "Sources : Music Business Worldwide (plainte de la PRS, expertise musicologique, proposition allemande), décision du tribunal de Munich (GEMA, juillet 2026) ; valorisations de Suno : [sources à préciser].",
+          "Photo d’a-ha : [crédit à renseigner]. Capture : Suno."
+        ],
+        "image_note": "Texte repris des slides et de la légende du post du 09/12/2026. Photo d’a-ha fournie par Anis, auteur et licence à compléter avant le lancement."
+      },
+      {
+        "a_valider": true,
+        "slug": "pink-floyd-version-inedite-de-dogs",
+        "rubrique": "Actu",
+        "titre": "50 ans après, Pink Floyd sort une version inédite de « Dogs »",
+        "titre_pill": "Dogs",
+        "date": "2026-12-10",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "Avant le coffret des 50 ans d’« Animals », Pink Floyd sort un premier mix de « Dogs » : d’autres paroles, un autre solo. Une occasion rare d’entendre comment un morceau de 17 minutes a changé entre la scène et le disque.",
+        "image": "pink-floyd-dogs-cochon.webp",
+        "image_alt": "Un cochon gonflable rose entre deux cheminées d’usine, au-dessus d’une ville",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "Un mix brut sorti des archives"
+          },
+          {
+            "type": "p",
+            "texte": "Pink Floyd publie « Dogs (Early Version Rough Mix) », une version jamais sortie. Les paroles sont différentes et le solo de guitare n’a rien à voir. Le 3 décembre, il y a 50 ans, le cochon gonflable de la pochette d’« Animals » s’envolait au-dessus de Londres."
+          },
+          {
+            "type": "image",
+            "fichier": "pink-floyd-animals.webp",
+            "alt": "La pochette d’« Animals » : une centrale électrique et ses quatre cheminées",
+            "legende": "La pochette d’« Animals » (1977).",
+            "credit": "Pochette : [crédit à renseigner]."
+          },
+          {
+            "type": "h2",
+            "texte": "La vie d’un morceau"
+          },
+          {
+            "type": "p",
+            "texte": "1974 : joué sur scène sous le titre « You’ve Got to Be Crazy »."
+          },
+          {
+            "type": "p",
+            "texte": "1976 : le mix brut enregistré en studio, publié aujourd’hui."
+          },
+          {
+            "type": "p",
+            "texte": "1977 : la version de l’album « Animals », environ 17 minutes."
+          },
+          {
+            "type": "h2",
+            "texte": "Animals 50, le 22 janvier"
+          },
+          {
+            "type": "p",
+            "texte": "Le coffret réunit les premières versions de « Dogs » et de « Sheep », le montage radio de « Sheep » fait en 1977, « Young Nicholas Jon », un titre inédit de Roger Waters, et le concert d’Oakland de 1977, enregistré en pirate par un fan de 19 ans."
+          },
+          {
+            "type": "image",
+            "fichier": "pink-floyd-animals-50.webp",
+            "alt": "Le visuel du coffret « Animals 50 »",
+            "legende": "Le coffret « Animals 50 ».",
+            "credit": "Visuel : [crédit à renseigner]."
+          }
+        ],
+        "credits": [
+          "Sources : Consequence, Ultimate Classic Rock, Stereogum (concert d’Oakland).",
+          "Images : [crédits à renseigner]."
+        ],
+        "image_note": "Texte repris des slides et de la légende du post du 10/12/2026 (@ retiré). Images fournies par Anis, auteur et licence à compléter avant le lancement."
+      },
+      {
+        "a_valider": true,
+        "slug": "levels-mastering-the-mix",
+        "rubrique": "Test plugin",
+        "titre": "Levels",
+        "titre_pill": "Levels",
+        "date": "2026-12-10",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "Ton mix sonne bien chez toi, mais il tient la route une fois sorti ? Levels de Mastering The Mix se pose sur ton master et te montre ce qui cloche : crêtes, loudness, stéréo, dynamique et basses. Vert quand c’est bon, rouge quand il faut corriger.",
+        "image": "levels-interface-large.webp",
+        "image_alt": "L’interface de Levels : les six sections disposées autour d’un grand cercle",
+        "corps": [
+          {
+            "type": "p",
+            "texte": "Un plugin de metering à poser sur ton master : il te montre ce qui cloche dans ton mix."
+          },
+          {
+            "type": "p",
+            "texte": "6 sections : Peak, Stereo Field, LUFS, LRA, Dynamic Range, Bass Space."
+          },
+          {
+            "type": "p",
+            "texte": "Vert / rouge : vert quand tout va bien, rouge quand il faut corriger."
+          },
+          {
+            "type": "p",
+            "texte": "Presets : CD, club, streaming, YouTube…"
+          },
+          {
+            "type": "image",
+            "fichier": "levels-interface.webp",
+            "alt": "L’interface complète de Levels",
+            "legende": "L’interface de Levels.",
+            "credit": "Capture : Mastering The Mix."
+          },
+          {
+            "type": "h2",
+            "texte": "Peak"
+          },
+          {
+            "type": "p",
+            "texte": "Un true peak meter pour vérifier que ton master ne clippe pas."
+          },
+          {
+            "type": "h2",
+            "texte": "LUFS"
+          },
+          {
+            "type": "p",
+            "texte": "Le loudness à court terme et intégré, à la norme EBU R128."
+          },
+          {
+            "type": "h2",
+            "texte": "Stereo Field"
+          },
+          {
+            "type": "p",
+            "texte": "Un vectorscope pour la largeur, un correlation meter pour la phase."
+          },
+          {
+            "type": "h2",
+            "texte": "Dynamic Range"
+          },
+          {
+            "type": "p",
+            "texte": "Tu vois tout de suite si ton morceau est surcompressé."
+          },
+          {
+            "type": "h2",
+            "texte": "LRA"
+          },
+          {
+            "type": "p",
+            "texte": "L’écart de loudness entre les différentes parties du morceau."
+          },
+          {
+            "type": "h2",
+            "texte": "Bass Space"
+          },
+          {
+            "type": "p",
+            "texte": "Repère les pistes qui envoient des basses dont tu n’as pas besoin."
+          },
+          {
+            "type": "h2",
+            "texte": "Les boutons d’écoute"
+          },
+          {
+            "type": "p",
+            "texte": "Ils changent ce que tu entends, pas ton mix."
+          },
+          {
+            "type": "h2",
+            "texte": "Ce qu’on en pense"
+          },
+          {
+            "type": "p",
+            "texte": "Son : non applicable (plugin d’analyse). Prise en main : 4,5/5. Interface : 4/5. Polyvalence : 5/5. Rapport qualité-prix : 4/5."
+          },
+          {
+            "type": "p",
+            "texte": "Note finale : 4,4/5."
+          },
+          {
+            "type": "citation",
+            "texte": "Un analyseur, on en a toujours besoin, et celui-ci se comprend tout de suite. Son visuel est plus moderne et plus agréable que la plupart des analyseurs classiques.",
+            "auteur": "Anis"
+          },
+          {
+            "type": "h2",
+            "texte": "On fait gagner 3 licences"
+          },
+          {
+            "type": "p",
+            "texte": "On fait gagner 3 licences de Levels de Mastering The Mix. Pour participer, ça se passe sur notre Instagram (themixfr) : commente LEVELS sous le post. Tirage au sort le 24 décembre 2026."
+          }
+        ],
+        "credits": [
+          "Test et avis : Anis.",
+          "Sources : Mastering The Mix et fiches revendeurs.",
+          "Captures : Mastering The Mix.",
+          "Collaboration commerciale avec Mastering The Mix : licences offertes à The Mix."
+        ],
+        "image_note": "Texte repris des slides validées (fiche, sections, avis, concours) et de la légende du post du 10/12/2026 ; phrase de participation reprise de la légende Facebook, date du tirage de la page du concours. Image d’ouverture : capture officielle centrée sur un fond de la couleur de l’interface, 1080 × 720."
+      },
+      {
+        "a_valider": true,
+        "slug": "angele-neiro-colors",
+        "rubrique": "Actu",
+        "titre": "Angèle inaugure le nouveau format de chez COLORS",
+        "titre_pill": "COLORS",
+        "date": "2026-12-11",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "COLORS sort de ses fonds colorés. Avec Sony, la plateforme lance NEIRO, des sessions qui montrent autant le son que la performance, chacune avec son film coulisses. Pour commencer : Angèle, et « On verra » en version orchestrale.",
+        "image": "neiro-angele-on-verra.webp",
+        "image_alt": "Angèle debout sur une scène sombre, dans une robe pailletée",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "COLORS change de fond"
+          },
+          {
+            "type": "p",
+            "texte": "COLORSxSTUDIOS et Sony lancent NEIRO, un programme de films de performance."
+          },
+          {
+            "type": "p",
+            "texte": "Le nom : « Timbre », en japonais. Le décor : une scène noire, loin des fonds colorés de COLORS. Le son : suivi par les ingénieurs audio de Sony. En plus : un film coulisses pour chaque session."
+          },
+          {
+            "type": "h2",
+            "texte": "« On verra » en orchestre"
+          },
+          {
+            "type": "p",
+            "texte": "Le premier film est une version orchestrale de « On verra ». Les ingénieurs audio de Sony ont suivi Angèle de l’arrangement jusqu’à l’enregistrement. Le son est pensé en audio 360."
+          },
+          {
+            "type": "image",
+            "fichier": "neiro-angele.webp",
+            "alt": "Portrait d’Angèle sur fond noir",
+            "legende": "Angèle.",
+            "credit": "Photo : [crédit à renseigner]."
+          },
+          {
+            "type": "h2",
+            "texte": "Angèle en chiffres"
+          },
+          {
+            "type": "p",
+            "texte": "Près de 4 milliards d’écoutes dans le monde. Un album, « Instinct », sorti en octobre. Et une tournée mondiale annoncée pour 2027."
+          },
+          {
+            "type": "image",
+            "fichier": "angele-instinct.webp",
+            "alt": "La pochette d’« Instinct » : une main tient une boule de verre",
+            "legende": "La pochette d’« Instinct ».",
+            "credit": "Pochette : [crédit à renseigner]."
+          }
+        ],
+        "credits": [
+          "Sources : Music Business Worldwide (NEIRO, COLORS et Sony), Boerse-Express (audio 360).",
+          "Images : [crédits à renseigner]."
+        ],
+        "image_note": "Texte repris des slides et de la légende du post du 11/12/2026 (@ retiré). Images fournies par Anis, auteur et licence à compléter avant le lancement."
+      },
+      {
+        "a_valider": true,
         "slug": "les-femmes-qui-font-le-son-part-1",
         "rubrique": "Divers",
         "titre": "Les femmes qui font le son (part 1)",
