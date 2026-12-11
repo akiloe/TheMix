@@ -53,14 +53,15 @@ fond_css = ("background-image:var(--fond);background-size:cover;background-posit
             "background-repeat:no-repeat;")
 
 links = [
-    ("Instagram", "https://www.instagram.com/themixfr/"),
-    ("TikTok", "https://www.tiktok.com/@themixfr"),
-    ("YouTube", "https://www.youtube.com/@themixfr"),
+    ("Instagram", "https://www.instagram.com/themixfr/", "@themixfr"),
+    ("TikTok", "https://www.tiktok.com/@themixfr", "@themixfr"),
+    ("YouTube", "https://www.youtube.com/@themixfr", "@themixfr"),
+    ("Spotify", "https://open.spotify.com/show/7IVuCLNk3zgEpAPhpwCONU", "The Mix Podcast"),
 ]
 items = "\n".join(
-    f'      <li><a href="{url}" rel="noopener" aria-label="The Mix sur {name} : @themixfr">'
-    f'<span class="net">{name}</span><span class="handle">@themixfr</span></a></li>'
-    for name, url in links
+    f'      <li><a href="{url}" rel="noopener" aria-label="The Mix sur {name} : {handle}">'
+    f'<span class="net">{name}</span><span class="handle">{handle}</span></a></li>'
+    for name, url, handle in links
 )
 
 html = f"""<!doctype html>

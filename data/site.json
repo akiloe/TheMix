@@ -22,6 +22,11 @@
         "nom": "YouTube",
         "url": "https://www.youtube.com/@themixfr",
         "handle": "@themixfr"
+      },
+      {
+        "nom": "Spotify",
+        "url": "https://open.spotify.com/show/7IVuCLNk3zgEpAPhpwCONU",
+        "handle": "The Mix Podcast"
       }
     ]
   },
