@@ -111,6 +111,13 @@
     "mention_cookies": "La lecture charge YouTube, qui dépose ses propres cookies.",
     "episodes": [
       {
+        "id": "dCerv3johzg",
+        "duree": "2:44:05",
+        "titre": "Ammar & Harrison : rec, mix, IA et la nouvelle génération d'ingés son (Tiakola, Maes, JRK 19...)",
+        "vignette": "dCerv3johzg.webp",
+        "_note": "Ajouté le 11/12/2026. Pas de miniature personnalisée sur YouTube : la vignette est l'image d'intro (logo) que montre la playlist."
+      },
+      {
         "id": "LkAMhY6htDw",
         "duree": "1:21:56",
         "titre": "AKM & Vincenzo : L'alchimie derrière les plus grands sons du rap FR (Niska, Djadja & Dinaz, Werenoi)",
