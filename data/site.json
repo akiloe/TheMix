@@ -148,6 +148,571 @@
     "titre_section": "Articles",
     "liste": [
       {
+        "slug": "focus-inge-ammar",
+        "rubrique": "Focus ingé",
+        "titre": "Focus sur Ammar",
+        "titre_pill": "Ammar",
+        "date": "2026-12-15",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "Des clés qu’on lui laisse le soir à son propre studio. Ammar, ingé rec et mix, a mixé « Ruinart » de R2, single de diamant, et enregistré Tiakola, Maes ou Niska. Son parcours, son matos, ses plugins.",
+        "image": "focus-inge-ammar-1.webp",
+        "image_alt": "Ammar, barbu, en chemise claire, assis dans un canapé face à un micro, pendant le podcast The Mix",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "Son palmarès"
+          },
+          {
+            "type": "p",
+            "texte": "Côté singles, il a mixé « Ruinart » de R2, single de diamant. Il a enregistré « Mélo Décalé » de Tiakola et « Maman ne le sait pas » de Ninho feat. Niska, tous les deux singles de platine."
+          },
+          {
+            "type": "p",
+            "texte": "Côté albums, il a fait le rec et le mix sur certains titres de « Mélo » de Tiakola, disque de diamant. Il a enregistré « Les derniers salopards » de Maes, disque de diamant, et « Mr Sal » de Niska, triple disque de platine."
+          },
+          {
+            "type": "image",
+            "fichier": "focus-inge-ammar-2.webp",
+            "alt": "Le palmarès d’Ammar : trois singles et trois albums certifiés, avec son rôle sur chacun",
+            "legende": "Le palmarès d’Ammar, dans notre carrousel. Certifications vérifiées sur le site du SNEP.",
+            "credit": "Visuel : The Mix."
+          },
+          {
+            "type": "h2",
+            "texte": "Le soir, on lui laisse les clés"
+          },
+          {
+            "type": "p",
+            "texte": "Pas d’école de son. Ammar apprend seul, dans sa chambre : des tutos YouTube et les pistes de ses potes rappeurs."
+          },
+          {
+            "type": "p",
+            "texte": "Ensuite, un ingé le forme et lui trouve un stage en post-prod. Le jour, des pubs et du doublage. Le soir, la musique avec ses potes."
+          },
+          {
+            "type": "h2",
+            "texte": "Bluesky, le tremplin"
+          },
+          {
+            "type": "p",
+            "texte": "Puis vient Bluesky. Pendant plusieurs années, il ne fait rien d’autre qu’enregistrer les artistes qui y passent. C’est là qu’il progresse le plus."
+          },
+          {
+            "type": "citation",
+            "texte": "Il y a eu 2, 3 ans où j’avais que ça dans ma vie.",
+            "auteur": "Ammar"
+          },
+          {
+            "type": "p",
+            "texte": "Au fil des séances, il croise Niska, Shay, Maes, Guy2Bezbar…"
+          },
+          {
+            "type": "h2",
+            "texte": "Maintenant, les clés sont à lui"
+          },
+          {
+            "type": "p",
+            "texte": "Il ouvre ensuite Choof Studio. D’abord une petite cabine à Montrouge, puis un lieu plus grand à Sèvres. Aujourd’hui, c’est Tiakola, Kerchak ou L2B qui passent la porte."
+          },
+          {
+            "type": "h2",
+            "texte": "Sa fiche d’ingé"
+          },
+          {
+            "type": "p",
+            "texte": "Spécialité : rec, mix et réal. DAW favori : Pro Tools. Interface audio : UA Apollo Twin. Enceintes de monitoring : APS Aeon 2 et PMC IB1."
+          },
+          {
+            "type": "h2",
+            "texte": "Ses trois plugins favoris"
+          },
+          {
+            "type": "p",
+            "texte": "Wavesfactory Spectre, Soundtoys Effect Rack et Cradle The God Particle."
+          },
+          {
+            "type": "image",
+            "fichier": "focus-inge-ammar-3.webp",
+            "alt": "L’interface de Spectre : cinq bandes colorées du violet au bleu sur un spectre de fréquences",
+            "legende": "Spectre, de Wavesfactory.",
+            "credit": "Image : Wavesfactory, via Plugin Boutique."
+          },
+          {
+            "type": "image",
+            "fichier": "focus-inge-ammar-4.webp",
+            "alt": "L’interface d’Effect Rack de Soundtoys, avec plusieurs effets empilés dans un rack en bois",
+            "legende": "Effect Rack, de Soundtoys.",
+            "credit": "Capture : Soundtoys."
+          }
+        ],
+        "credits": [
+          "Sources : questionnaire rempli par Ammar ; podcast The Mix ; certifications : SNEP.",
+          "Images : podcast The Mix (ouverture), The Mix, Wavesfactory (via Plugin Boutique), Soundtoys."
+        ]
+      },
+      {
+        "slug": "spotify-wrapped-2026-france",
+        "rubrique": "Actu",
+        "titre": "Spotify Wrapped 2026 : le récap France",
+        "titre_pill": "France",
+        "date": "2026-12-15",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "Le Wrapped 2026 est tombé, et voici le récap France. Sixième année de suite tout en haut pour Jul. Mais l’histoire de ce Wrapped, c’est Werenoi : album le plus écouté de France et quatre projets dans le top 10, un an et demi après sa disparition.",
+        "image": "spotify-wrapped-2026-france-1.webp",
+        "image_alt": "Le top 10 des artistes les plus écoutés en France sur Spotify en 2026, de Jul à La Rvfleuze",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "Jul, sixième année en tête"
+          },
+          {
+            "type": "p",
+            "texte": "Le 2 décembre, Spotify a publié son Wrapped 2026, le bilan des écoutes de l’année. En France, pas de changement tout en haut : Jul reste l’artiste le plus écouté, pour la sixième année de suite. Derrière lui, Ninho et Werenoi complètent le podium."
+          },
+          {
+            "type": "h2",
+            "texte": "Le top 10 des artistes"
+          },
+          {
+            "type": "p",
+            "texte": "Dans l’ordre : Jul, Ninho, Werenoi, GIMS, PLK, Tiakola, Theodora, SDM, PNL et La Rvfleuze. Dix artistes francophones, et une seule femme : Theodora, septième."
+          },
+          {
+            "type": "h2",
+            "texte": "Werenoi, toujours là"
+          },
+          {
+            "type": "p",
+            "texte": "« Pyramide 2 » est l’album le plus écouté de l’année en France. Et ce n’est pas le seul : Werenoi place quatre albums dans le top 10."
+          },
+          {
+            "type": "p",
+            "texte": "Le rappeur est mort en mai 2025, il y a un an et demi. Son public, lui, ne l’a pas lâché. C’est la vraie histoire de ce Wrapped."
+          },
+          {
+            "type": "h2",
+            "texte": "Le titre de l’année"
+          },
+          {
+            "type": "p",
+            "texte": "Côté morceaux, c’est « melodrama » de Disiz et Theodora qui a été le plus écouté en France. Theodora est donc deux fois dans ce bilan : dans le top 10 des artistes, et sur le titre de l’année."
+          },
+          {
+            "type": "p",
+            "texte": "Et pour ceux qui regardent qui a fait sonner le morceau : au mixage de « melodrama », on retrouve Thomas Sega et Jules Fradet."
+          },
+          {
+            "type": "h2",
+            "texte": "La France écoute la France"
+          },
+          {
+            "type": "p",
+            "texte": "Les écoutes d’artistes français progressent de 7 % sur un an. Et les indépendants pèsent plus lourd ici qu’ailleurs : 45 % en France, contre 38 % en moyenne dans le monde."
+          },
+          {
+            "type": "image",
+            "fichier": "spotify-wrapped-2026-france-2.webp",
+            "alt": "Graphique : part des indépendants, 45 % en France contre 38 % en moyenne mondiale",
+            "legende": "La part des indépendants, en France et dans le monde.",
+            "credit": "Visuel : The Mix."
+          },
+          {
+            "type": "p",
+            "texte": "Au niveau mondial, Bad Bunny est numéro un pour la cinquième fois."
+          }
+        ],
+        "credits": [
+          "Sources : Journal du Geek, Konbini, crédits YouTube de « melodrama ».",
+          "Visuels : The Mix."
+        ]
+      },
+      {
+        "slug": "spotify-supprime-400-postes",
+        "rubrique": "Actu",
+        "titre": "Spotify supprime 400 postes",
+        "titre_pill": "400 postes",
+        "date": "2026-12-15",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "Spotify licencie 400 personnes et en menace 250 autres en 2027. La plateforme qui pèse le plus dans les revenus des artistes se réorganise.",
+        "image": "spotify-supprime-400-postes-1.webp",
+        "image_alt": "Visuel The Mix « 5 % des effectifs » : 400 postes supprimés, 250 autres menacés en 2027, fermeture du bureau des Pays-Bas proposée, 7 mois d’indemnités en moyenne",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "5 % des effectifs"
+          },
+          {
+            "type": "p",
+            "texte": "L’annonce date du 9 décembre. Spotify supprime 400 postes, soit environ 5 % de ses effectifs. Autrement dit, à peu près un poste sur vingt disparaît."
+          },
+          {
+            "type": "p",
+            "texte": "Ce sont les deux PDG de Spotify qui l’ont annoncé. Pour eux, le secteur traverse son plus gros bouleversement depuis le piratage et le mobile."
+          },
+          {
+            "type": "h2",
+            "texte": "Ce qui est annoncé"
+          },
+          {
+            "type": "p",
+            "texte": "L’annonce se lit en deux temps. D’un côté, 400 postes supprimés. De l’autre, 250 autres postes menacés en 2027 : ceux-là ne sont pas supprimés à ce stade, ils sont sur la sellette pour l’an prochain."
+          },
+          {
+            "type": "p",
+            "texte": "Aux Pays-Bas, Spotify propose de fermer son bureau. C’est une proposition : la fermeture n’est pas actée."
+          },
+          {
+            "type": "p",
+            "texte": "Pour les personnes concernées, le salaire est maintenu jusqu’à la fin de l’année. Ensuite, elles touchent en moyenne 7 mois d’indemnités."
+          },
+          {
+            "type": "h2",
+            "texte": "Pourquoi ça compte pour la musique"
+          },
+          {
+            "type": "p",
+            "texte": "Spotify, c’est la plateforme qui pèse le plus dans les revenus des artistes. Quand elle se réorganise, c’est tout le secteur qui regarde. La suite se jouera en 2027, avec les 250 postes encore menacés."
+          }
+        ],
+        "credits": [
+          "Source : annonce de Spotify du 9 décembre 2026.",
+          "Visuel : The Mix."
+        ]
+      },
+      {
+        "slug": "top-preampli-plugin",
+        "rubrique": "Divers",
+        "titre": "Top préampli plugin",
+        "titre_pill": "plugin",
+        "date": "2026-12-14",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "Cinq préamplis en plugin, pour avoir le son des machines sans le rack. Slate Digital, Universal Audio, Arturia et Waves : ce qu’ils proposent, et combien ça coûte.",
+        "image": "top-preampli-plugin-1.webp",
+        "image_alt": "Les modules de la Virtual Preamp Collection de Slate Digital, sur fond noir",
+        "corps": [
+          {
+            "type": "p",
+            "texte": "Le son des machines, sans le rack. Voici notre top de cinq préamplis en plugin, avec pour chacun ce qu’il apporte et son prix catalogue."
+          },
+          {
+            "type": "h2",
+            "texte": "1. Slate Digital Virtual Preamp Collection"
+          },
+          {
+            "type": "p",
+            "texte": "Deux préamplis dans la même collection : un transistor anglais et un à lampes allemand. Prix catalogue : 49 $, le moins cher de ce top, à égalité avec l’Arturia."
+          },
+          {
+            "type": "h2",
+            "texte": "2. UAD Neve 1073 Preamp & EQ"
+          },
+          {
+            "type": "p",
+            "texte": "Chez Universal Audio, le 1073 est une émulation sous licence AMS Neve. Prix catalogue : 299 $, le plus cher des cinq."
+          },
+          {
+            "type": "image",
+            "fichier": "top-preampli-plugin-2.webp",
+            "alt": "L’interface du plugin UAD Neve 1073 Preamp & EQ, dans son cadre en bois",
+            "legende": "Le Neve 1073 Preamp & EQ d’Universal Audio.",
+            "credit": "Visuel : Universal Audio, via MusicRadar."
+          },
+          {
+            "type": "h2",
+            "texte": "3. UAD Avalon VT-737"
+          },
+          {
+            "type": "p",
+            "texte": "Toujours chez Universal Audio : la tranche Avalon, version plugin. Prix catalogue : 149 $."
+          },
+          {
+            "type": "image",
+            "fichier": "top-preampli-plugin-3.webp",
+            "alt": "La face avant argentée du plugin UAD Avalon VT-737, avec son VU-mètre au centre",
+            "legende": "L’Avalon VT-737 en plugin, chez Universal Audio.",
+            "credit": "Visuel : Universal Audio, via Guitar Center."
+          },
+          {
+            "type": "h2",
+            "texte": "4. Arturia Pre 1973"
+          },
+          {
+            "type": "p",
+            "texte": "Le 1073 d’Arturia. Prix catalogue : 49 $, relevé chez Plugin Boutique."
+          },
+          {
+            "type": "image",
+            "fichier": "top-preampli-plugin-4.webp",
+            "alt": "L’interface bleue du plugin Arturia Pre 1973, avec deux VU-mètres",
+            "legende": "Le Pre 1973 d’Arturia.",
+            "credit": "Capture : Arturia."
+          },
+          {
+            "type": "h2",
+            "texte": "5. Waves Scheps 73"
+          },
+          {
+            "type": "p",
+            "texte": "Encore le 1073, cette fois revu par Waves avec l’ingé qui donne son nom au plugin. Prix catalogue : 129 $."
+          },
+          {
+            "type": "image",
+            "fichier": "top-preampli-plugin-5.webp",
+            "alt": "L’interface du plugin Waves Scheps 73 : préampli et égaliseur à gauche, VU-mètres et faders à droite",
+            "legende": "Le Scheps 73 de Waves.",
+            "credit": "Visuel : Waves, recadré."
+          },
+          {
+            "type": "h2",
+            "texte": "Le 1073, partout"
+          },
+          {
+            "type": "p",
+            "texte": "Tu l’as remarqué : trois plugins de ce top tournent autour du même préampli, le Neve 1073. Universal Audio en fait une émulation sous licence AMS Neve, Arturia en propose sa version avec le Pre 1973, et le Scheps 73 de Waves le reproduit aussi."
+          },
+          {
+            "type": "p",
+            "texte": "Côté budget, l’écart est large : de 49 $ pour Slate Digital et Arturia à 299 $ pour le Neve 1073 d’Universal Audio. Entre les deux, le Scheps 73 de Waves à 129 $ et l’Avalon VT-737 à 149 $."
+          },
+          {
+            "type": "h2",
+            "texte": "À propos des prix"
+          },
+          {
+            "type": "p",
+            "texte": "Les prix indiqués sont des prix catalogue, relevés le 3 décembre 2026, hors promo. Ils peuvent avoir bougé depuis."
+          }
+        ],
+        "credits": [
+          "Sources : Slate Digital, Universal Audio, Arturia, Waves ; prix catalogue relevés le 3 décembre 2026, hors promo (Arturia Pre 1973 : Plugin Boutique).",
+          "Images : Slate Digital, Universal Audio (via MusicRadar et Guitar Center), Arturia, Waves."
+        ]
+      },
+      {
+        "slug": "musique-ia-trois-sanctions-en-une-semaine",
+        "rubrique": "Actu",
+        "titre": "Une semaine, trois sanctions : la musique IA perd sa place, son salaire et ses trophées",
+        "titre_pill": "trophées",
+        "date": "2026-12-14",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "Tidal supprime, YouTube ne paie plus, les Ivors excluent. En une semaine, la musique générée par IA a pris trois coups. Chacun place la limite à un endroit différent, et pour un beatmaker qui utilise l’IA comme outil, ça change tout.",
+        "image": "musique-ia-trois-sanctions-en-une-semaine-1.webp",
+        "image_alt": "Visuel The Mix « Tidal fait le ménage » : 27 millions de titres 100 % IA supprimés depuis le 9 décembre, 43 % des envois récents, 94 % venaient de Suno, 96 % n’avaient jamais été écoutés",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "Tidal fait le ménage"
+          },
+          {
+            "type": "p",
+            "texte": "Depuis le 9 décembre, Tidal a supprimé 27 millions de titres 100 % IA. Ça représente 43 % des envois reçus par la plateforme sur les trois derniers mois. Et ils venaient presque tous du même endroit : 94 % avaient été faits avec Suno."
+          },
+          {
+            "type": "p",
+            "texte": "Le chiffre qui dit tout, c’est celui-là : 96 % de ces titres n’avaient jamais été écoutés. Personne ne les cherchait, personne ne les jouait. Ils remplissaient juste le catalogue."
+          },
+          {
+            "type": "h2",
+            "texte": "Trois façons de sanctionner"
+          },
+          {
+            "type": "p",
+            "texte": "Tidal n’est pas le seul à bouger. Mais chaque plateforme a choisi sa méthode, et elles ne se valent pas."
+          },
+          {
+            "type": "p",
+            "texte": "Tidal, c’est la plus radicale : le 100 % IA est supprimé, point."
+          },
+          {
+            "type": "p",
+            "texte": "YouTube a choisi, le 4 décembre, de couper l’argent : la musique 100 % IA n’est plus payée sur les revenus des abonnements, et elle sort des recommandations. Elle reste en ligne, mais elle ne rapporte plus rien de ce côté-là et on ne te la pousse plus."
+          },
+          {
+            "type": "p",
+            "texte": "Deezer et Spotify, eux, n’interdisent rien. Ils gardent les titres, les étiquettent et les cachent des recommandations. La musique est toujours là, il faut juste aller la chercher."
+          },
+          {
+            "type": "h2",
+            "texte": "Les Ivors ferment la porte"
+          },
+          {
+            "type": "p",
+            "texte": "Le 7 décembre, au Royaume-Uni, les Ivors ont tranché : une musique qui contient de l’IA ne pourra pas concourir aux Ivor Novello Awards 2027. Ici, ce n’est plus une question de place ou d’argent, c’est une question de trophée."
+          },
+          {
+            "type": "h2",
+            "texte": "Et pour les beatmakers ?"
+          },
+          {
+            "type": "p",
+            "texte": "Si tu te sers de l’IA comme d’un outil parmi d’autres, regarde bien où passe la ligne. Un stem ou un mastering IA, ça passe sur Tidal et YouTube : seul le 100 % IA est visé."
+          },
+          {
+            "type": "p",
+            "texte": "Pour obtenir certains prix, en revanche, c’est éliminatoire. Aux Ivors, la règle ne vise pas que les morceaux entièrement générés : il suffit que la musique contienne de l’IA."
+          },
+          {
+            "type": "p",
+            "texte": "Résultat : un même morceau peut être en règle sur une plateforme et hors jeu pour un prix. Chacun place la limite à un endroit différent, et c’est à toi de savoir où elle se trouve avant de sortir ton titre."
+          }
+        ],
+        "credits": [
+          "Sources : themusic.tech, Clubic et annonce de Tidal sur X et Instagram (Tidal) ; Consequence, TechCrunch et Variety (YouTube) ; Music Business Worldwide et Billboard (Ivors) ; Selectra (Deezer et Spotify).",
+          "Visuel : The Mix."
+        ]
+      },
+      {
+        "slug": "le-prix-d-un-son-dans-gta-vi",
+        "rubrique": "Actu",
+        "titre": "Le prix d’un son dans GTA VI",
+        "titre_pill": "GTA VI",
+        "date": "2026-12-13",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "Combien vaut ton morceau dans GTA VI ? D’après un document interne de Rockstar qui a fuité, ça ne dépend pas du morceau, mais du meilleur disque de ta carrière. Des chiffres non confirmés par Rockstar, mais rares sur la synchro dans le jeu vidéo.",
+        "image": "le-prix-d-un-son-dans-gta-vi-1.webp",
+        "image_alt": "L’artwork officiel de GTA VI : Lucia et Jason adossés à une voiture, sous les palmiers, avec le logo Grand Theft Auto",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "Une grille qui a fuité"
+          },
+          {
+            "type": "p",
+            "texte": "Le média The Ankler a pu consulter un document interne de Rockstar. On y apprend que, pour les radios de GTA VI, le studio a licencié plus de 800 morceaux déjà sortis. La facture totale est estimée entre 11 et 16 millions de dollars."
+          },
+          {
+            "type": "p",
+            "texte": "Point important : c’est une fuite. Rockstar n’a rien confirmé. Mais des chiffres pareils sont rares sur la synchro dans le jeu vidéo, c’est-à-dire le fait de placer un morceau existant dans un jeu."
+          },
+          {
+            "type": "h2",
+            "texte": "Le prix d’une licence"
+          },
+          {
+            "type": "p",
+            "texte": "C’est là que la grille devient intéressante. Le prix ne dépend pas du morceau choisi. Il dépend du meilleur album de la carrière de l’artiste, selon ses certifications."
+          },
+          {
+            "type": "image",
+            "fichier": "le-prix-d-un-son-dans-gta-vi-2.webp",
+            "alt": "Graphique en barres du prix d’une licence selon la certification de l’artiste : 6 875 $, 7 500 $, 8 750 $ et 20 000 $",
+            "legende": "La grille de prix, telle que rapportée par The Ankler.",
+            "credit": "Visuel : The Mix."
+          },
+          {
+            "type": "p",
+            "texte": "Concrètement : un artiste qui n’a jamais eu de disque d’or touche 6 875 $. Disque d’or : 7 500 $. Platine : 8 750 $. Diamant, soit 10 fois platine : 20 000 $."
+          },
+          {
+            "type": "p",
+            "texte": "L’écart est faible. Un artiste diamant ne touche même pas trois fois plus qu’un artiste jamais certifié. Le gros de la différence se joue tout en haut de l’échelle, entre platine et diamant."
+          },
+          {
+            "type": "h2",
+            "texte": "Deux licences par titre"
+          },
+          {
+            "type": "p",
+            "texte": "Il y a un détail à ne pas oublier. Chaque morceau demande deux licences : une pour l’enregistrement, une autre pour la composition. Le prix réel est donc doublé."
+          },
+          {
+            "type": "p",
+            "texte": "Exemple donné avec cette grille : les deux titres de U2 présents dans le jeu coûteraient environ 80 000 $ au total."
+          },
+          {
+            "type": "p",
+            "texte": "Et ce calcul ne couvre pas tout. Il ne compte ni la musique originale composée pour le jeu, ni l’album de 34 titres sorti avec GTA VI."
+          },
+          {
+            "type": "h2",
+            "texte": "À l’échelle du jeu"
+          },
+          {
+            "type": "image",
+            "fichier": "le-prix-d-un-son-dans-gta-vi-3.webp",
+            "alt": "Visuel de sortie de GTA VI : Lucia et Jason sur le capot d’une voiture, avec le logo Grand Theft Auto et la mention Out now",
+            "legende": "Le visuel de sortie de GTA VI.",
+            "credit": "Image : Rockstar Games, miniature de sa vidéo YouTube."
+          },
+          {
+            "type": "p",
+            "texte": "Le jour de sa sortie, GTA VI a rapporté 3,79 milliards de dollars, selon Take-Two. Face à ce chiffre, les 11 à 16 millions de dollars consacrés à la musique sous licence restent une petite ligne du budget."
+          },
+          {
+            "type": "p",
+            "texte": "Petite ligne, mais pas anodine : aucun cadre de l’industrie n’avait vu un jeu dépenser autant pour sa musique au lancement. Pour les artistes, la leçon est simple. Dans GTA VI, ce n’est pas le morceau qui fixe le prix, c’est la carrière."
+          }
+        ],
+        "credits": [
+          "Sources : The Ankler, via Digital Music News et GTABoom (grille de prix, titres de U2) ; Take-Two (3,79 milliards de dollars le jour de la sortie).",
+          "Images : Rockstar Games (artwork officiel de GTA VI ; miniature YouTube). Graphique : The Mix."
+        ]
+      },
+      {
+        "slug": "the-bern-unit-compresseur-metropolis",
+        "rubrique": "Actu",
+        "titre": "The Bern Unit, le compresseur secret de Metropolis",
+        "titre_pill": "Metropolis",
+        "date": "2026-12-12",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "Les plugins copient d’habitude du matériel qu’on peut acheter. The Bern Unit, lui, reproduit un compresseur unique, construit pour la salle de mastering de Matt Colton à Metropolis Studios, à Londres. Et il sort à 79,99 $ au lancement.",
+        "image": "the-bern-unit-compresseur-metropolis-1.webp",
+        "image_alt": "Une régie de Metropolis Studios : une grande console, des écoutes et des fauteuils, sous un éclairage chaud",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "Un appareil unique"
+          },
+          {
+            "type": "p",
+            "texte": "Brainworx et Plugin Alliance sortent The Bern Unit. C’est la modélisation d’un compresseur conçu par Richard Bellingham pour Matt Colton, ingénieur mastering à Metropolis Studios, à Londres."
+          },
+          {
+            "type": "p",
+            "texte": "Ce qui rend la sortie intéressante, c’est l’appareil d’origine. D’habitude, un plugin copie du matériel qu’on peut acheter. Ici, non : l’original n’a jamais été vendu ni copié hors du studio. Il n’en existait qu’un seul exemplaire, construit pour une seule salle de mastering."
+          },
+          {
+            "type": "image",
+            "fichier": "the-bern-unit-compresseur-metropolis-2.webp",
+            "alt": "Une régie de Metropolis Studios vue de face : une large console, des écoutes entre deux lampes et deux écrans",
+            "legende": "Metropolis Studios, à Londres.",
+            "credit": "Image : Metropolis Studios, extrait de sa vidéo YouTube."
+          },
+          {
+            "type": "h2",
+            "texte": "Ce qu’il y a dedans"
+          },
+          {
+            "type": "p",
+            "texte": "Premier réglage : les transformateurs d’entrée et de sortie. On peut les activer ou non."
+          },
+          {
+            "type": "p",
+            "texte": "Deuxième réglage : des amplis opérationnels de style 2520. Ils ajoutent plus ou moins de densité harmonique au signal."
+          },
+          {
+            "type": "p",
+            "texte": "Enfin, le mode « Metro ». C’est le filtre de sidechain maison, celui qui décide à quoi le compresseur réagit. Il est pensé pour les cordes, le piano et les sons très expressifs."
+          },
+          {
+            "type": "h2",
+            "texte": "79,99 $ au lancement"
+          },
+          {
+            "type": "p",
+            "texte": "The Bern Unit est proposé à 79,99 $ au lancement. Le plugin passera ensuite à 149 $."
+          },
+          {
+            "type": "p",
+            "texte": "C’est tout l’intérêt de la sortie. Un outil qui n’existait qu’en un seul exemplaire, dans une salle de mastering pro, arrive dans n’importe quel home studio."
+          }
+        ],
+        "credits": [
+          "Sources : Rekkerd (3 décembre 2026), Plugin Alliance.",
+          "Images : Metropolis Studios, miniature et extrait de sa vidéo YouTube."
+        ]
+      },
+      {
         "a_valider": true,
         "slug": "les-coulisses-de-flower-in-a-hurricane",
         "rubrique": "Les coulisses de…",
