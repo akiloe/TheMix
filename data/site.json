@@ -148,6 +148,116 @@
     "titre_section": "Articles",
     "liste": [
       {
+        "slug": "qui-est-derriere-flower-in-a-hurricane",
+        "rubrique": "Divers",
+        "titre": "Qui est derrière « Flower in a Hurricane »",
+        "titre_pill": "Hurricane",
+        "date": "2026-12-16",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "Justice feat. Tame Impala, SZA et King Gizzard & The Lizard Wizard, numéro 1 du Top Singles en France. Voici qui l’a enregistré, mixé, masterisé et produit.",
+        "image": "qui-est-derriere-flower-in-a-hurricane-1.webp",
+        "image_alt": "Les deux membres de Justice sur scène derrière leurs machines, dans la fumée, en noir et blanc",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "Au rec"
+          },
+          {
+            "type": "p",
+            "texte": "Justice (Gaspard Augé et Xavier de Rosnay), Kevin Parker et Hector Castro sont crédités à l’ingé son. Leur poste exact n’est pas précisé : on les range sous « rec »."
+          },
+          {
+            "type": "h2",
+            "texte": "Au mix et au mastering"
+          },
+          {
+            "type": "p",
+            "texte": "Le mix est signé Eric J. Dubowsky. Le mastering, Matt Colton."
+          },
+          {
+            "type": "h2",
+            "texte": "À la prod"
+          },
+          {
+            "type": "p",
+            "texte": "Justice et Kevin Parker."
+          },
+          {
+            "type": "h2",
+            "texte": "Côté label"
+          },
+          {
+            "type": "p",
+            "texte": "Les sources ne disent pas toutes la même chose. On retient Because Music et Rockstar Games."
+          },
+          {
+            "type": "image",
+            "fichier": "qui-est-derriere-flower-in-a-hurricane-2.webp",
+            "alt": "Les crédits de « Flower in a Hurricane » sur une photo de Justice en concert : rec, mix, mastering, production, label, et le n° 1 du Top Singles SNEP",
+            "legende": "Les crédits du titre, dans notre carrousel.",
+            "credit": "Visuel : The Mix. Photo : Krists Luhaers (CC BY 2.0, via Wikimedia Commons), recadrée."
+          },
+          {
+            "type": "h2",
+            "texte": "Numéro 1 en France"
+          },
+          {
+            "type": "p",
+            "texte": "Le titre a été numéro 1 du Top Singles du SNEP en semaine 48, au classement du 27 novembre 2026."
+          }
+        ],
+        "credits": [
+          "Sources : crédits officiels (Tidal, via Wikipédia), Top Singles du SNEP (semaine 48).",
+          "Photo : Justice en concert (2017), Krists Luhaers, CC BY 2.0, via Wikimedia Commons, recadrée.",
+          "Visuel : The Mix."
+        ]
+      },
+      {
+        "slug": "vevo-ferme-apres-17-ans",
+        "rubrique": "Actu",
+        "titre": "Vevo ferme après 17 ans",
+        "titre_pill": "17 ans",
+        "date": "2026-12-16",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "Le logo qui était sous tous les clips des années 2010 disparaît. Vevo ferme le 30 mars 2027, et ses vidéos passent sur les chaînes YouTube des artistes.",
+        "image": "vevo-ferme-apres-17-ans-1.webp",
+        "image_alt": "Visuel The Mix « Fin le 30 mars » : 2009, créé par Universal et Sony ; 2018, fin du site et de l’appli ; 30 mars 2027, fermeture complète",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "Fin le 30 mars"
+          },
+          {
+            "type": "p",
+            "texte": "L’annonce vient du conseil d’administration de Vevo, dans un communiqué du 8 décembre 2026. Les ventes et la vidéo s’arrêtent petit à petit, jusqu’à la fermeture complète, le 30 mars 2027."
+          },
+          {
+            "type": "h2",
+            "texte": "17 ans de clips"
+          },
+          {
+            "type": "p",
+            "texte": "Vevo a été créé en 2009 par Universal et Sony. En 2018, le site et l’appli ferment : depuis, tout passe par YouTube."
+          },
+          {
+            "type": "h2",
+            "texte": "Et les clips ?"
+          },
+          {
+            "type": "p",
+            "texte": "Ils restent en ligne : après le 30 mars, toutes les vidéos passent sur les chaînes YouTube des artistes."
+          },
+          {
+            "type": "p",
+            "texte": "Pour les artistes et les labels, c’est le moment de vérifier à qui appartient la chaîne et où vont les vues."
+          }
+        ],
+        "credits": [
+          "Source : communiqué du conseil d’administration de Vevo, 8 décembre 2026.",
+          "Visuel : The Mix."
+        ]
+      },
+      {
         "slug": "focus-inge-ammar",
         "rubrique": "Focus ingé",
         "titre": "Focus sur Ammar",
