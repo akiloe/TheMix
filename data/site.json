@@ -148,6 +148,163 @@
     "titre_section": "Articles",
     "liste": [
       {
+        "slug": "grands-prix-sacem-m6",
+        "rubrique": "Actu",
+        "titre": "Les Grands Prix Sacem passent en prime time",
+        "titre_pill": "prime time",
+        "date": "2026-12-17",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "Pour la première fois, les Grands Prix Sacem passent en prime time, sur M6. Les auteurs, compositeurs et éditeurs ont enfin leur soirée à la télé, et c’est l’occasion de comprendre qui touche quoi quand un morceau tourne.",
+        "image": "grands-prix-sacem-m6-1.webp",
+        "image_alt": "Deux hommes posent, récompense en main, devant le mur des Grands Prix Sacem 2026, sous le titre « Pour la première fois, les Grands Prix Sacem passent en prime time »",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "C’est quoi, la Sacem ?"
+          },
+          {
+            "type": "p",
+            "texte": "Quand un morceau passe en radio, en concert ou en streaming, la Sacem collecte des droits et les reverse à ceux qui l’ont écrit, composé et édité."
+          },
+          {
+            "type": "p",
+            "texte": "Elle est créée en 1851. Les premiers Grands Prix arrivent dans les années 1940, et la cérémonie devient annuelle en 2006."
+          },
+          {
+            "type": "image",
+            "fichier": "grands-prix-sacem-m6-2.webp",
+            "alt": "La Sacem en quatre dates : 1851, création ; années 1940, premiers Grands Prix ; 2006, naissance de la cérémonie annuelle ; 2026, 21 prix et M6 en prime time",
+            "legende": "La Sacem en quatre dates, dans notre carrousel.",
+            "credit": "Visuel : The Mix."
+          },
+          {
+            "type": "h2",
+            "texte": "21 prix pour les 175 ans"
+          },
+          {
+            "type": "p",
+            "texte": "Le 30 novembre 2026, la Sacem a récompensé 21 auteurs, compositeurs et éditeurs au Théâtre du Châtelet. Aya Nakamura reçoit le Grand Prix des 175 ans."
+          },
+          {
+            "type": "image",
+            "fichier": "grands-prix-sacem-m6-3.webp",
+            "alt": "La salle du Théâtre du Châtelet pleine, vue des balcons, en noir et blanc",
+            "legende": "La salle du Théâtre du Châtelet, dans notre carrousel.",
+            "credit": "Visuel : The Mix. Photo : Sacem, passée en noir et blanc."
+          },
+          {
+            "type": "h2",
+            "texte": "Enfin à la télé"
+          },
+          {
+            "type": "p",
+            "texte": "Pour la première fois, M6 diffuse la cérémonie en prime time, en décembre. Ce n’est pas un direct, et le jour de la diffusion n’a pas été annoncé officiellement."
+          }
+        ],
+        "credits": [
+          "Sources : Just Music, Sortiraparis, Stéphane Larue, Fnac L’Éclaireur, RTBF.",
+          "Photos : Sacem.",
+          "Visuels : The Mix."
+        ]
+      },
+      {
+        "slug": "bandsintown-le-rap-decroche-en-concert",
+        "rubrique": "Actu",
+        "titre": "Le rap décroche en concert",
+        "titre_pill": "concert",
+        "date": "2026-12-16",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "Le rap domine le streaming, mais sur Bandsintown, ses clics vers la billetterie reculent de 21 % dans le monde. Il reste pourtant le 3e genre le plus demandé en concert.",
+        "image": "bandsintown-le-rap-decroche-en-concert-1.webp",
+        "image_alt": "Graphique The Mix des clics vers la billetterie sur Bandsintown, 2026 par rapport à 2025 : rock +24,5 %, pop +21 %, country −5,8 %, hip-hop −21,4 %",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "−21 % pour le hip-hop"
+          },
+          {
+            "type": "p",
+            "texte": "Sur Bandsintown en 2026, les clics vers la billetterie (des fans qui cliquent pour acheter une place) progressent de 12,9 % tous genres confondus, par rapport à 2025."
+          },
+          {
+            "type": "p",
+            "texte": "La K-pop s’envole : +210 %. Le rock prend 24,5 %, la pop 21 %. La country recule de 5,8 %. Et le hip-hop plonge : −21,4 %."
+          },
+          {
+            "type": "image",
+            "fichier": "bandsintown-le-rap-decroche-en-concert-2.webp",
+            "alt": "Les clics vers la billetterie sur Bandsintown en 2026 : K-pop +210 %, rock +24,5 %, pop +21 %, hip-hop −21,4 %",
+            "legende": "Les chiffres de Bandsintown, dans notre carrousel.",
+            "credit": "Visuel : The Mix."
+          },
+          {
+            "type": "h2",
+            "texte": "Pas mort pour autant"
+          },
+          {
+            "type": "p",
+            "texte": "Le hip-hop reste le 3e genre qui attire le plus de clics vers la billetterie dans le monde, derrière le rock et la pop."
+          },
+          {
+            "type": "p",
+            "texte": "Et un clic montre une envie d’y aller, pas un billet acheté."
+          }
+        ],
+        "credits": [
+          "Sources : communiqué de Bandsintown « 2026 Fan High Notes » (8 décembre 2026), Billboard, Hypebot, Wisevoter.",
+          "Graphique et visuel : The Mix."
+        ]
+      },
+      {
+        "slug": "gum-le-general-midi-revient",
+        "rubrique": "Actu",
+        "titre": "Le General MIDI revient",
+        "titre_pill": "MIDI",
+        "date": "2026-12-14",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "Les sons General MIDI de ta vieille carte son, rejoués par de vrais musiciens dans un studio écossais. Christian Henson, cofondateur de Spitfire Audio, relance le standard des années 90 dans un plugin, avec une version gratuite.",
+        "image": "gum-le-general-midi-revient-1.webp",
+        "image_alt": "L’interface de GUM, de The Crow Hill Company : un grand cadran rond, des boutons ronds numérotés et un clavier",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "C’est quoi, le General MIDI ?"
+          },
+          {
+            "type": "p",
+            "texte": "C’est une liste de 128 instruments fixée au début des années 90. Grâce à elle, un fichier MIDI joue le même piano ou la même basse sur n’importe quel appareil."
+          },
+          {
+            "type": "p",
+            "texte": "C’est le son des sonneries, des vieux jeux vidéo et des cartes son de l’époque."
+          },
+          {
+            "type": "h2",
+            "texte": "128 instruments réenregistrés"
+          },
+          {
+            "type": "p",
+            "texte": "Christian Henson, cofondateur de Spitfire Audio, lance GUM avec son studio The Crow Hill Company. Les 128 instruments ont été rejoués par de vrais musiciens au studio Castlesound, près d’Édimbourg."
+          },
+          {
+            "type": "h2",
+            "texte": "Gratuit pour commencer"
+          },
+          {
+            "type": "p",
+            "texte": "GUM existe en version gratuite et en version Pro. Pour l’instant, seule la première banque est sortie : huit claviers."
+          },
+          {
+            "type": "p",
+            "texte": "Les 16 banques de huit instruments arriveront une par mois, en VST3, AU et AAX."
+          }
+        ],
+        "credits": [
+          "Sources : MusicRadar (2 décembre 2026), Rekkerd, revolution808.",
+          "Image : The Crow Hill Company, miniature de sa vidéo YouTube, recadrée."
+        ]
+      },
+      {
         "slug": "qui-est-derriere-flower-in-a-hurricane",
         "rubrique": "Divers",
         "titre": "Qui est derrière « Flower in a Hurricane »",
