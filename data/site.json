@@ -148,6 +148,233 @@
     "titre_section": "Articles",
     "liste": [
       {
+        "slug": "top-compresseurs-multibande",
+        "rubrique": "Divers",
+        "titre": "Top compresseurs multibande",
+        "titre_pill": "multibande",
+        "date": "2026-12-21",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "L’outil qui fait peur à tout le monde au début, alors qu’il n’est pas si compliqué. 14 plugins pour t’y mettre, du plus simple aux émulations de légendes à lampes.",
+        "image": "top-compresseurs-multibande-1.webp",
+        "image_alt": "La face avant bleue d’un compresseur Tube-Tech SMC 2B, avec ses réglages pour les bandes HIGH, MID et LOW",
+        "corps": [
+          {
+            "type": "p",
+            "texte": "Le multibande fait peur à tout le monde au début. Pourtant, il n’est pas si compliqué, et il est surtout indispensable. Voici 14 plugins pour t’y mettre."
+          },
+          {
+            "type": "h2",
+            "texte": "1. Waves C4 et C6"
+          },
+          {
+            "type": "p",
+            "texte": "Les classiques : 4 bandes pour le C4, 6 pour le C6."
+          },
+          {
+            "type": "h2",
+            "texte": "2. FabFilter Pro-MB"
+          },
+          {
+            "type": "p",
+            "texte": "Le multibande moderne : précis, visuel, intuitif."
+          },
+          {
+            "type": "h2",
+            "texte": "3. iZotope Ozone Dynamics"
+          },
+          {
+            "type": "p",
+            "texte": "Le multibande de la suite Ozone, parfait en mastering."
+          },
+          {
+            "type": "h2",
+            "texte": "4. UAD Precision Multiband"
+          },
+          {
+            "type": "p",
+            "texte": "5 bandes, et chacune peut travailler en gate, en expander ou en compresseur."
+          },
+          {
+            "type": "h2",
+            "texte": "5. McDSP MC2000 et MC404"
+          },
+          {
+            "type": "p",
+            "texte": "Un classique culte et musical."
+          },
+          {
+            "type": "h2",
+            "texte": "6. oeksound bloom"
+          },
+          {
+            "type": "p",
+            "texte": "Un « adaptive tone shaper », qui rééquilibre le son."
+          },
+          {
+            "type": "h2",
+            "texte": "7. SSL G3 MultiBusComp"
+          },
+          {
+            "type": "p",
+            "texte": "La glue du G comp de SSL, par bandes de fréquences."
+          },
+          {
+            "type": "h2",
+            "texte": "8. Softube Tube-Tech SMC 2B"
+          },
+          {
+            "type": "p",
+            "texte": "Le multibande à lampes iconique de Tube-Tech, en plugin."
+          },
+          {
+            "type": "h2",
+            "texte": "9. Lindell 354E"
+          },
+          {
+            "type": "p",
+            "texte": "Inspiré du Neve 2254E : chaud et doux."
+          },
+          {
+            "type": "h2",
+            "texte": "10. Lindell Audio MBC"
+          },
+          {
+            "type": "p",
+            "texte": "Inspiré de l’API 2500 : punchy et coloré."
+          },
+          {
+            "type": "h2",
+            "texte": "11. Softube Drawmer 1973"
+          },
+          {
+            "type": "p",
+            "texte": "Le multibande de Drawmer : chaleureux et doux."
+          },
+          {
+            "type": "h2",
+            "texte": "12. IK Multimedia T-RackS Quad Comp"
+          },
+          {
+            "type": "p",
+            "texte": "Jusqu’à 4 bandes, avec une compression de type opto."
+          },
+          {
+            "type": "h2",
+            "texte": "13. Leapwing DynOne"
+          },
+          {
+            "type": "p",
+            "texte": "Ultra transparent, pour le master et les bus."
+          },
+          {
+            "type": "h2",
+            "texte": "14. Avid Pro Multiband Dynamics"
+          },
+          {
+            "type": "p",
+            "texte": "Simple et efficace, rien de plus. Il est inclus avec l’abonnement Pro Tools Ultimate."
+          }
+        ],
+        "credits": [
+          "Sources : oeksound (via MusicTech), Gearnews, Plugin Alliance, Avid, KVR Audio.",
+          "Photo : Tube-Tech SMC 2B, Jon Gos, CC BY 2.0, via Wikimedia Commons, recadrée."
+        ]
+      },
+      {
+        "slug": "tif-2fik-album-surprise",
+        "rubrique": "Actu",
+        "titre": "TIF, l’album surprise avant Bercy",
+        "titre_pill": "Bercy",
+        "date": "2026-12-21",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "TIF sort « 2FIK » sans prévenir : son deuxième projet de 14 titres en 2026, sur son propre label. Prochaine étape : deux Accor Arena en avril.",
+        "image": "tif-2fik-album-surprise-1.webp",
+        "image_alt": "Visuel The Mix « Une année chargée », avec la pochette de « SAVASHUIA » : un CD dont une partie est en mosaïque",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "Sorti sans prévenir"
+          },
+          {
+            "type": "p",
+            "texte": "Le 18 décembre, TIF sort « 2FIK » sans single ni annonce : 14 titres pour 29 minutes, sur son label Houma Sweet Houma."
+          },
+          {
+            "type": "p",
+            "texte": "On y entend Marwan Moussa sur « ANA W ALBI » et RSKO sur « GIZEH »."
+          },
+          {
+            "type": "h2",
+            "texte": "Une année chargée"
+          },
+          {
+            "type": "p",
+            "texte": "En mai, TIF sortait déjà « SAVASHUIA » : 14 titres sur l’exil, depuis son départ d’Algérie à 18 ans. Sept mois plus tard, il enchaîne avec ce deuxième projet."
+          },
+          {
+            "type": "h2",
+            "texte": "Prochaine étape : Bercy"
+          },
+          {
+            "type": "p",
+            "texte": "La suite se passe sur scène, avec deux Accor Arena les 28 et 29 avril 2027."
+          }
+        ],
+        "credits": [
+          "Pochette de « SAVASHUIA » : TIF, via Deezer.",
+          "Visuel : The Mix."
+        ]
+      },
+      {
+        "slug": "rachats-musique-2026",
+        "rubrique": "Actu",
+        "titre": "2026 : la musique se rachète à coups de milliards",
+        "titre_pill": "milliards",
+        "date": "2026-12-20",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "BMG, Sony, Primary Wave : en 2026, les catalogues de musique se sont vendus par milliards. Les droits d’un morceau sont devenus un placement.",
+        "image": "rachats-musique-2026-1.webp",
+        "image_alt": "Visuel The Mix « Les plus gros rachats » : BMG et Concord, près de 7 milliards de dollars ; Sony et Recognition, jusqu’à 3,9 milliards ; Primary Wave et Kobalt",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "BMG et Concord : près de 7 milliards"
+          },
+          {
+            "type": "p",
+            "texte": "C’est le plus gros montant de notre liste : près de 7 milliards de dollars pour Concord. Avec ce rachat, BMG devient une « 4e major »."
+          },
+          {
+            "type": "h2",
+            "texte": "Sony et Recognition : 45 000 titres"
+          },
+          {
+            "type": "p",
+            "texte": "Sony met jusqu’à 3,9 milliards de dollars sur Recognition. À la clé : 45 000 titres."
+          },
+          {
+            "type": "h2",
+            "texte": "Primary Wave et Kobalt"
+          },
+          {
+            "type": "p",
+            "texte": "Kobalt, l’éditeur indépendant, change de mains lui aussi : il passe chez Primary Wave."
+          },
+          {
+            "type": "h2",
+            "texte": "Un morceau, un placement"
+          },
+          {
+            "type": "p",
+            "texte": "Le point commun de ces rachats : les droits d’un morceau sont devenus un placement."
+          }
+        ],
+        "credits": [
+          "Source : Billboard, « The 6 Biggest Music Mergers & Acquisitions of 2026 » (9 décembre 2026).",
+          "Visuel : The Mix."
+        ]
+      },
+      {
         "slug": "pile-mauvais-djo-le-hit-en-retard",
         "rubrique": "Actu",
         "titre": "« Pilé », le hit qui avait un an de retard",
