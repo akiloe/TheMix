@@ -148,6 +148,70 @@
     "titre_section": "Articles",
     "liste": [
       {
+        "slug": "album-evolutif-rap-francais",
+        "rubrique": "Actu",
+        "titre": "L’album évolutif, un format né du streaming",
+        "titre_pill": "streaming",
+        "date": "2026-12-22",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "Zamdane a ajouté 16 titres inédits à « RAHMA », un an et demi après sa sortie. Nekfeu, Damso, PLK, Gims, Djadja & Dinaz : l’album évolutif est devenu une stratégie du rap français.",
+        "image": "album-evolutif-rap-francais-1.webp",
+        "image_alt": "Visuel The Mix sur Zamdane, avec la pochette rouge de « RAHMA wa SABR » : deux silhouettes enlacées",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "Zamdane rouvre son album"
+          },
+          {
+            "type": "p",
+            "texte": "Le 11 décembre, Zamdane rouvre son album et ajoute 16 titres inédits à « RAHMA », sorti en mai 2025. L’album devient « RAHMA wa SABR » : 32 morceaux."
+          },
+          {
+            "type": "h2",
+            "texte": "Un album doit-il encore avoir une version finale ?"
+          },
+          {
+            "type": "p",
+            "texte": "En 2019, Nekfeu sort « Les Étoiles vagabondes » avec 18 titres, puis 34 titres 15 jours plus tard. Résultat : 11 semaines n° 1."
+          },
+          {
+            "type": "h2",
+            "texte": "Le rap FR s’y est mis"
+          },
+          {
+            "type": "p",
+            "texte": "Damso sort « QALF » en 2020, puis y ajoute 11 titres en 2021."
+          },
+          {
+            "type": "p",
+            "texte": "PLK découpe « Chambre 140 » en 3 parties, sorties en 2 semaines : de 11 à 31 titres, en janvier 2024."
+          },
+          {
+            "type": "p",
+            "texte": "Chez Gims, « Le Nord se souvient » est un EP en septembre 2024. Trois mois plus tard, il est devenu « L’Odyssée »."
+          },
+          {
+            "type": "image",
+            "fichier": "album-evolutif-rap-francais-2.webp",
+            "alt": "Visuel The Mix « Le rap FR s’y est mis » : Damso, « QALF », 11 titres ajoutés en 2021 ; PLK, « Chambre 140 », 3 parties en 2 semaines ; Gims, « Le Nord se souvient », un EP en septembre 2024",
+            "legende": "Damso, PLK et Gims, dans notre carrousel.",
+            "credit": "Visuel : The Mix. Pochettes via Deezer."
+          },
+          {
+            "type": "h2",
+            "texte": "Encore plus loin"
+          },
+          {
+            "type": "p",
+            "texte": "En septembre 2026, Djadja & Dinaz sortent « Matière Noire » : une playlist de 15 titres, qui peut accueillir de nouveaux morceaux à tout moment. Le projet n’a plus de version finale."
+          }
+        ],
+        "credits": [
+          "Pochettes de « RAHMA wa SABR » (Zamdane), « QALF infinity » (Damso), « Chambre 140 (Part.3) » (PLK) et « Le Nord se souvient » (Gims) : via Deezer.",
+          "Visuels : The Mix."
+        ]
+      },
+      {
         "slug": "top-compresseurs-multibande",
         "rubrique": "Divers",
         "titre": "Top compresseurs multibande",
