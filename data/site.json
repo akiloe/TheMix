@@ -148,6 +148,218 @@
     "titre_section": "Articles",
     "liste": [
       {
+        "slug": "apple-music-selfie-sing",
+        "rubrique": "Actu",
+        "titre": "Apple propose une nouvelle façon de consommer la musique",
+        "titre_pill": "musique",
+        "date": "2026-12-24",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "Avec Selfie Sing, Apple Music te filme pendant que tu chantes sur le morceau, voix de l’artiste réglable. La fonction est disponible depuis le 16 décembre sur les iPhone récents.",
+        "image": "apple-music-selfie-sing-1.webp",
+        "image_alt": "Visuel The Mix « Comment ça marche » : la caméra, un bouton dans l’écran des paroles ; la voix, que tu baisses ; le clip, que tu enregistres et partages",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "Comment ça marche"
+          },
+          {
+            "type": "p",
+            "texte": "Selfie Sing fonctionne sur les titres compatibles. Un bouton dans l’écran des paroles ouvre la caméra avant. Tu baisses la voix de l’artiste, tu ajoutes des effets, puis tu t’enregistres et tu partages la vidéo."
+          },
+          {
+            "type": "p",
+            "texte": "La fonction est réservée aux abonnés, sur iPhone 16 Pro ou plus récent, avec iOS 27.3."
+          },
+          {
+            "type": "h2",
+            "texte": "Comment Apple enlève la voix ?"
+          },
+          {
+            "type": "p",
+            "texte": "Selfie Sing complète Apple Music Sing, lancé en 2022. Pour celui-ci, une IA intégrée au téléphone sépare la voix du reste du morceau, en temps réel."
+          },
+          {
+            "type": "p",
+            "texte": "Pour Selfie Sing, Apple n’a pas détaillé la technique. Et la voix ne disparaît jamais tout à fait : le curseur la baisse sans la supprimer."
+          },
+          {
+            "type": "h2",
+            "texte": "On n’écoute plus, on participe"
+          },
+          {
+            "type": "p",
+            "texte": "Chanter dessus, le remixer par IA chez Spotify, en faire un duo sur TikTok : les plateformes veulent qu’on joue avec la musique, pas seulement qu’on l’écoute."
+          },
+          {
+            "type": "p",
+            "texte": "Pour les artistes, un morceau devient aussi un terrain de jeu pour leurs fans."
+          }
+        ],
+        "credits": [
+          "Sources : Apple (16 décembre 2026), TechCrunch (2022).",
+          "Visuel : The Mix."
+        ]
+      },
+      {
+        "slug": "focus-inge-jules-fradet",
+        "rubrique": "Focus ingé",
+        "titre": "Focus sur Jules Fradet",
+        "titre_pill": "Jules Fradet",
+        "date": "2026-12-24",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "Il est au mix de « melodrama », le titre le plus streamé de 2026 en France. Focus sur Jules Fradet, l’ingé bruxellois derrière Damso, Caballero & JeanJass et Disiz.",
+        "image": "focus-inge-jules-fradet-1.webp",
+        "image_alt": "Visuel The Mix « Au mix du titre le plus streamé de 2026 », avec la pochette bleue et mauve de « melodrama » de Disiz et Theodora, single de diamant",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "Au mix du titre de l’année"
+          },
+          {
+            "type": "p",
+            "texte": "« melodrama », de Disiz et Theodora, est n° 1 de l’année en France, sur Spotify et sur Deezer. Au 30 mars 2026, le titre comptait 23 semaines en tête du Top Singles : record battu, devant « Happy ». Il est single de diamant."
+          },
+          {
+            "type": "p",
+            "texte": "Au mixage, Jules Fradet partage le crédit avec Thomas Sega."
+          },
+          {
+            "type": "h2",
+            "texte": "Son palmarès"
+          },
+          {
+            "type": "p",
+            "texte": "Côté singles : « BXL ZOO » de Damso et Hamza, single de diamant ; « Brrr » de Vladimir Cauchemar, Laylow, Rim’K et Asdek, single d’or ; « Sur la piste » d’Eva, single d’or."
+          },
+          {
+            "type": "p",
+            "texte": "Côté albums : « QALF » de Damso, disque de diamant ; « Sincèrement » de Hamza, triple disque de platine ; « High & Fines Herbes » de Caballero & JeanJass, disque d’or."
+          },
+          {
+            "type": "image",
+            "fichier": "focus-inge-jules-fradet-2.webp",
+            "alt": "Le palmarès de Jules Fradet : trois singles et trois albums certifiés, du diamant à l’or",
+            "legende": "Le palmarès de Jules Fradet, dans notre carrousel.",
+            "credit": "Visuel : The Mix."
+          },
+          {
+            "type": "h2",
+            "texte": "De la basse à la console"
+          },
+          {
+            "type": "p",
+            "texte": "Bassiste au lycée, il découvre l’ingénierie du son en enregistrant ses premiers morceaux. Formé à la SAE Bruxelles, il débute comme assistant au DADA. Il y réalise ses premières sessions et y évolue pendant 10 ans."
+          },
+          {
+            "type": "p",
+            "texte": "En 2017, il rejoint le Studio Planet avec Caballero & JeanJass. Il y travaille toujours."
+          },
+          {
+            "type": "h2",
+            "texte": "Un incontournable de la scène francophone"
+          },
+          {
+            "type": "p",
+            "texte": "Basé à Bruxelles, il a travaillé avec Damso, Caballero & JeanJass, Jazzy Bazz, Disiz, Iliona, Eva, Prinzly, Da Uzi, Baloji, Mairo, Yes McCan, HD La Relève ou La Smala."
+          },
+          {
+            "type": "p",
+            "texte": "Il a aussi été ingénieur FOH (le son de la salle, en concert) sur les tournées de Damso et, récemment, pour Hamza et Kaaris."
+          },
+          {
+            "type": "h2",
+            "texte": "Sa fiche d’ingé"
+          },
+          {
+            "type": "p",
+            "texte": "En carrière depuis 2008. Spécialité : enregistrement et mixage. DAW favori : Pro Tools. Interface audio : Pro Tools HDX, avec des convertisseurs Lynx et Prism. Enceintes de monitoring : ATC SCM45."
+          },
+          {
+            "type": "p",
+            "texte": "Ses trois plugins favoris : BF76, Magic Death Eye et Metric Halo ChannelStrip."
+          },
+          {
+            "type": "h2",
+            "texte": "La philosophie avant la machine"
+          },
+          {
+            "type": "p",
+            "texte": "Du rap à la pop, de la musique au cinéma, il diversifie ses projets avec une seule ligne directrice : clarté, impact et véritable éthique de travail."
+          },
+          {
+            "type": "citation",
+            "texte": "Ce qui m’intéresse le plus, ce n’est pas telle ou telle machine, mais la philosophie de la session.",
+            "auteur": "Jules Fradet"
+          }
+        ],
+        "credits": [
+          "Sources : AFP, ICI, Ouest-France (« melodrama ») ; Qobuz et YouTube (crédits de mixage) ; certifications : SNEP, Wikipédia, Booska-P.",
+          "Pochette de « melodrama » : Carré Bleu Production / Sony Music, via YouTube.",
+          "Visuels : The Mix."
+        ]
+      },
+      {
+        "slug": "spotify-remix-par-ia",
+        "rubrique": "Actu",
+        "titre": "Spotify développe un outil pour créer des remix par IA",
+        "titre_pill": "remix par IA",
+        "date": "2026-12-23",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "Spotify développe un outil de remix par IA, et des e-mails de Kobalt détaillent comment les ayants droit seraient payés : à l’entraînement, à la génération et à l’écoute.",
+        "image": "spotify-remix-par-ia-1.webp",
+        "image_alt": "Visuel The Mix « Trois rémunérations » : l’entraînement, la génération et l’écoute",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "L’outil"
+          },
+          {
+            "type": "p",
+            "texte": "C’est une fonction pour les abonnés : tu choisis un morceau et l’IA en fait une autre version. Un remix dans un autre style, par exemple de la pop vers la country, ou une reprise, comme si un autre artiste la chantait."
+          },
+          {
+            "type": "p",
+            "texte": "Seuls les artistes et auteurs qui ont accepté sont concernés. Les remixes restent sur Spotify, et les ayants droit pourront demander leur retrait."
+          },
+          {
+            "type": "h2",
+            "texte": "Trois rémunérations"
+          },
+          {
+            "type": "p",
+            "texte": "L’entraînement : les auteurs sont payés pour avoir servi à entraîner l’IA."
+          },
+          {
+            "type": "p",
+            "texte": "La génération : ils sont payés chaque fois qu’un morceau sert de base à un remix, même si le remix n’est jamais écouté."
+          },
+          {
+            "type": "p",
+            "texte": "L’écoute : les streams du remix reviennent aux ayants droit du morceau d’origine, pas à la personne qui a fait le remix."
+          },
+          {
+            "type": "h2",
+            "texte": "Ce qui reste flou"
+          },
+          {
+            "type": "p",
+            "texte": "Spotify a annoncé l’outil en mai avec Universal, sans dire comment les artistes seraient payés. Ces trois rémunérations viennent d’e-mails de l’éditeur Kobalt, révélés par Billboard le 16 décembre et confirmés par Spotify."
+          },
+          {
+            "type": "p",
+            "texte": "Selon le Financial Times, l’outil de remix serait une option payante : 4 à 5 dollars par mois en plus de l’abonnement Premium, avec une sortie visée début 2027."
+          },
+          {
+            "type": "p",
+            "texte": "Et chez certains éditeurs (Kobalt, Peermusic), les auteurs sont inclus par défaut : ils doivent demander à sortir."
+          }
+        ],
+        "credits": [
+          "Sources : Billboard (16 décembre 2026), Financial Times, RouteNote, PC Gamer, Digital Trends.",
+          "Visuel : The Mix."
+        ]
+      },
+      {
         "slug": "album-evolutif-rap-francais",
         "rubrique": "Actu",
         "titre": "L’album évolutif, un format né du streaming",
