@@ -148,6 +148,178 @@
     "titre_section": "Articles",
     "liste": [
       {
+        "slug": "top-preampli",
+        "rubrique": "Divers",
+        "titre": "Top préampli",
+        "titre_pill": "préampli",
+        "date": "2026-12-25",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "Cinq préamplis qu’on croise dans tous les studios, du rack à 4 lampes au module série 500 : ce qu’ils proposent, et combien ça coûte.",
+        "image": "top-preampli-1.webp",
+        "image_alt": "Un module Neve 1073 Classic sur fond noir, bouton de gain rouge au premier plan",
+        "corps": [
+          {
+            "type": "p",
+            "texte": "Neve, Avalon, API, Universal Audio, Focusrite : voici notre top de cinq préamplis analogiques, avec pour chacun ce qu’il apporte et son prix neuf."
+          },
+          {
+            "type": "h2",
+            "texte": "1. Neve 1073SPX"
+          },
+          {
+            "type": "p",
+            "texte": "Le 1073, le préampli le plus copié du studio, en rack. Prix : 1 699 €."
+          },
+          {
+            "type": "image",
+            "fichier": "top-preampli-2.webp",
+            "alt": "La face avant du Neve 1073SPX en rack, avec son bouton de gain rouge et ses réglages d’EQ",
+            "legende": "Le 1073SPX de Neve.",
+            "credit": "Photo : AMS Neve."
+          },
+          {
+            "type": "h2",
+            "texte": "2. Avalon VT-737sp"
+          },
+          {
+            "type": "p",
+            "texte": "Un préampli à 4 lampes, un compresseur optique et un EQ dans le même rack. Prix : 3 999 €, le plus cher de ce top."
+          },
+          {
+            "type": "image",
+            "fichier": "top-preampli-3.webp",
+            "alt": "La face avant argentée de l’Avalon VT-737sp, avec son VU-mètre au centre",
+            "legende": "Le VT-737sp d’Avalon.",
+            "credit": "Photo : Avalon Design, recadrée."
+          },
+          {
+            "type": "h2",
+            "texte": "3. API 512c"
+          },
+          {
+            "type": "p",
+            "texte": "Le préampli des consoles API, en module série 500. Prix : 999 €."
+          },
+          {
+            "type": "image",
+            "fichier": "top-preampli-4.webp",
+            "alt": "Le module API 512c, face noire avec bouton de gain bleu et boutons de couleur",
+            "legende": "Le 512c d’API.",
+            "credit": "Photo : API."
+          },
+          {
+            "type": "h2",
+            "texte": "4. Universal Audio Solo 610"
+          },
+          {
+            "type": "p",
+            "texte": "Le préampli à lampes de la console 610 de Bill Putnam. Prix : 1 199 $, relevé en dollars."
+          },
+          {
+            "type": "image",
+            "fichier": "top-preampli-5.webp",
+            "alt": "Le préampli Universal Audio Solo/610, boîtier noir à poignée avec deux gros boutons, gain et level",
+            "legende": "Le Solo 610 d’Universal Audio.",
+            "credit": "Photo : Universal Audio, via Guitar Center."
+          },
+          {
+            "type": "h2",
+            "texte": "5. Focusrite ISA One"
+          },
+          {
+            "type": "p",
+            "texte": "Le circuit de l’ISA110, en version de bureau. Prix : 539 €, le moins cher des cinq."
+          },
+          {
+            "type": "image",
+            "fichier": "top-preampli-6.webp",
+            "alt": "Le préampli Focusrite ISA One, face avant bleue et grise avec VU-mètre éclairé",
+            "legende": "L’ISA One de Focusrite.",
+            "credit": "Photo : Focusrite, via Guitar Center."
+          },
+          {
+            "type": "h2",
+            "texte": "À propos des prix"
+          },
+          {
+            "type": "p",
+            "texte": "Les prix indiqués ont été relevés le 3 décembre 2026, pour du matériel neuf, hors promo. Ils peuvent avoir bougé depuis."
+          }
+        ],
+        "credits": [
+          "Prix relevés le 3 décembre 2026, neufs, hors promo : Thomann (Neve, Avalon, Focusrite), Sonovente (API), Sweetwater (Universal Audio).",
+          "Images : AMS Neve, Avalon Design, API, Universal Audio et Focusrite (via Guitar Center)."
+        ]
+      },
+      {
+        "slug": "la-sphere-s-exporte-a-orlando",
+        "rubrique": "Actu",
+        "titre": "Après Las Vegas, la Sphere s’exporte",
+        "titre_pill": "s’exporte",
+        "date": "2026-12-25",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "Après Las Vegas, une Sphere de 18 000 places est prévue à Orlando. Le vrai atout de la salle, c’est le son : 167 000 haut-parleurs et un son envoyé en faisceau, au même volume du premier au dernier rang.",
+        "image": "la-sphere-s-exporte-a-orlando-1.webp",
+        "image_alt": "Rendu du projet de Sphere à Orlando : une salle en forme de globe terrestre lumineux, au coucher du soleil",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "Le projet"
+          },
+          {
+            "type": "p",
+            "texte": "Sphere Entertainment et Universal Destinations (les parcs de Comcast, sans lien avec Universal Music) prévoient une Sphere de 18 000 places à Orlando."
+          },
+          {
+            "type": "p",
+            "texte": "Date, coût, travaux : rien n’est encore annoncé."
+          },
+          {
+            "type": "h2",
+            "texte": "Le son de la Sphere"
+          },
+          {
+            "type": "p",
+            "texte": "La Sphere, c’est 167 000 haut-parleurs. Le système a été conçu avec l’allemand Holoplot : 1 600 modules fixes, de près de 100 haut-parleurs chacun."
+          },
+          {
+            "type": "p",
+            "texte": "Le son part en faisceau. Il garde le même volume du premier au dernier rang, et deux zones de la salle peuvent entendre deux sons différents."
+          },
+          {
+            "type": "p",
+            "texte": "Il y a aussi 10 000 sièges qui vibrent, avec des vibreurs basses fréquences calés sur la musique. Les sièges sont recouverts d’une matière qui renvoie le son comme la peau humaine : la salle sonne pareil, pleine ou vide."
+          },
+          {
+            "type": "image",
+            "fichier": "la-sphere-s-exporte-a-orlando-2.webp",
+            "alt": "Visuel The Mix « Le son de la Sphere » : 167 000 haut-parleurs, un son en faisceau, 10 000 sièges qui vibrent",
+            "legende": "Le son de la Sphere, dans notre carrousel.",
+            "credit": "Visuel : The Mix."
+          },
+          {
+            "type": "h2",
+            "texte": "Une Sphere, puis dix"
+          },
+          {
+            "type": "p",
+            "texte": "Las Vegas a ouvert en 2023, avec 17 600 places. C’est la première salle du classement 2026 de Billboard."
+          },
+          {
+            "type": "p",
+            "texte": "Abu Dhabi doit suivre fin 2029, avec jusqu’à 20 000 places. Dans le Maryland, c’est une « mini Sphere » de 6 000 places qui est prévue."
+          },
+          {
+            "type": "p",
+            "texte": "Le patron, James Dolan, vise au moins cinq Sphere ouvertes d’ici 5 à 6 ans."
+          }
+        ],
+        "credits": [
+          "Sources : Music Business Worldwide, Sphere Entertainment et Holoplot (24 juillet 2023), Mix, Fast Company, Las Vegas Sun.",
+          "Images : rendu officiel Sphere Entertainment / Universal Destinations, via Music Business Worldwide ; visuel The Mix."
+        ]
+      },
+      {
         "slug": "apple-music-selfie-sing",
         "rubrique": "Actu",
         "titre": "Apple propose une nouvelle façon de consommer la musique",
