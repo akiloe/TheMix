@@ -148,6 +148,126 @@
     "titre_section": "Articles",
     "liste": [
       {
+        "slug": "volume-i-un-milliard-pour-la-musique",
+        "rubrique": "Actu",
+        "titre": "Un milliard de dollars pour investir dans la musique",
+        "titre_pill": "musique",
+        "date": "2026-12-26",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "Le fondateur de Downtown lance Volume I avec Warburg Pincus et ICONIQ : environ un milliard de dollars pour investir dans les entreprises de services de la musique, du live et du sport.",
+        "image": "volume-i-un-milliard-pour-la-musique-1.webp",
+        "image_alt": "Visuel The Mix « Volume I, c’est quoi ? » : un nouveau fonds d’investissement lancé avec Warburg Pincus et ICONIQ",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "Qui est Justin Kalifowitz ?"
+          },
+          {
+            "type": "p",
+            "texte": "En 2007, il fonde Downtown, un éditeur qui gère notamment des droits de John Lennon et de Miles Davis. Downtown devient ensuite une entreprise de services pour artistes et labels."
+          },
+          {
+            "type": "p",
+            "texte": "Il vend ces services à Universal pour 775 millions de dollars, une vente finalisée en février 2026."
+          },
+          {
+            "type": "h2",
+            "texte": "Volume I, c’est quoi ?"
+          },
+          {
+            "type": "p",
+            "texte": "Un nouveau fonds d’investissement, annoncé le 17 décembre 2026. Il démarre avec environ 1 milliard de dollars, selon le Wall Street Journal."
+          },
+          {
+            "type": "p",
+            "texte": "Deux gros investisseurs le lancent avec lui : Warburg Pincus, du capital-investissement, avec plus de 110 milliards de dollars gérés, et ICONIQ, une société d’investissement, avec plus de 100 milliards."
+          },
+          {
+            "type": "h2",
+            "texte": "Pour acheter quoi ?"
+          },
+          {
+            "type": "p",
+            "texte": "Des parts dans des entreprises valant de 500 millions à 2 milliards de dollars, dans la musique, le live, le divertissement et le sport."
+          },
+          {
+            "type": "p",
+            "texte": "Pas des catalogues de chansons, mais les services derrière. L’exemple de Kalifowitz : une billetterie qui vend des places pour Broadway comme pour les Knicks."
+          },
+          {
+            "type": "image",
+            "fichier": "volume-i-un-milliard-pour-la-musique-2.webp",
+            "alt": "Visuel The Mix « Pour acheter quoi ? » : des parts dans des entreprises valant 500 millions à 2 milliards de dollars, pas des catalogues de chansons",
+            "legende": "Ce que vise Volume I, dans notre carrousel.",
+            "credit": "Visuel : The Mix."
+          }
+        ],
+        "credits": [
+          "Sources : Music Business Worldwide (annonce du 17 décembre 2026), Wall Street Journal (montant).",
+          "Visuels : The Mix."
+        ]
+      },
+      {
+        "slug": "streaming-devant-la-radio-aux-etats-unis",
+        "rubrique": "Actu",
+        "titre": "Le streaming passe devant la radio aux États-Unis",
+        "titre_pill": "États-Unis",
+        "date": "2026-12-26",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "Aux États-Unis, le streaming touche désormais plus d’auditeurs chaque jour que la radio, selon Edison Research. Mais en voiture, la radio garde plus de la moitié du temps d’écoute.",
+        "image": "streaming-devant-la-radio-aux-etats-unis-1.webp",
+        "image_alt": "Visuel The Mix « Le basculement » : le streaming passe de 27 % à 46 % entre 2015 et 2026, la radio de 61 % à 43 %",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "Le basculement"
+          },
+          {
+            "type": "p",
+            "texte": "Chaque jour, 46 % des Américains de 13 ans et plus écoutent de la musique en streaming, contre 43 % pour la radio."
+          },
+          {
+            "type": "p",
+            "texte": "En 2015, l’écart était dans l’autre sens : 27 % pour le streaming, 61 % pour la radio."
+          },
+          {
+            "type": "p",
+            "texte": "Attention, ces chiffres comptent les gens qui écoutent chaque jour, pas le temps qu’ils y passent."
+          },
+          {
+            "type": "h2",
+            "texte": "Mais pas partout"
+          },
+          {
+            "type": "p",
+            "texte": "En voiture, 53 % du temps d’écoute va encore à la radio. Le streaming musical n’y pèse que 17 %."
+          },
+          {
+            "type": "image",
+            "fichier": "streaming-devant-la-radio-aux-etats-unis-2.webp",
+            "alt": "Visuel The Mix « Mais pas partout » : 53 % du temps d’écoute en voiture va à la radio, 56 % de l’écoute audio se fait à la demande, 81 % des 12 ans et plus ont écouté de l’audio en ligne le mois dernier, 13 % des fans de podcasts les regardent surtout sur une télé",
+            "legende": "Où la radio résiste, dans notre carrousel.",
+            "credit": "Visuel : The Mix."
+          },
+          {
+            "type": "h2",
+            "texte": "L’audio à la demande, et les podcasts à la télé"
+          },
+          {
+            "type": "p",
+            "texte": "56 % de l’écoute audio se fait à la demande. Et 81 % des 12 ans et plus ont écouté de l’audio en ligne au cours du dernier mois mesuré, un record."
+          },
+          {
+            "type": "p",
+            "texte": "Les podcasts changent aussi d’écran : 13 % des fans de podcasts les regardent surtout sur une télé. En 2021, ils étaient 1 %."
+          }
+        ],
+        "credits": [
+          "Source : Edison Research / SSRS (2026).",
+          "Visuels : The Mix."
+        ]
+      },
+      {
         "slug": "top-preampli",
         "rubrique": "Divers",
         "titre": "Top préampli",
