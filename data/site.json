@@ -148,6 +148,114 @@
     "titre_section": "Articles",
     "liste": [
       {
+        "slug": "majors-qui-controle-la-musique-aux-etats-unis",
+        "rubrique": "Actu",
+        "titre": "Qui contrôle vraiment la musique aux États-Unis ?",
+        "titre_pill": "États-Unis ?",
+        "date": "2026-12-27",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "Universal, Sony et Warner contrôlent 88,5 % du marché américain en 2026, selon HITS. Universal prend environ 3,5 points en un an, en partie grâce au rachat des activités de Downtown.",
+        "image": "majors-qui-controle-la-musique-aux-etats-unis-1.webp",
+        "image_alt": "Visuel The Mix « Les chiffres 2026 » : Universal 42,2 %, Sony 27,5 %, Warner 18,8 %, indépendants 11,5 % du marché américain",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "Les chiffres 2026"
+          },
+          {
+            "type": "p",
+            "texte": "Les trois majors pèsent 88,5 % du marché américain en 2026, selon le magazine HITS : 42,2 % pour Universal, 27,5 % pour Sony et 18,8 % pour Warner. Il reste 11,5 % pour les indépendants."
+          },
+          {
+            "type": "h2",
+            "texte": "Pourquoi Universal grimpe"
+          },
+          {
+            "type": "p",
+            "texte": "Universal gagne environ 3,5 points en un an. La major profite en partie du rachat des activités de Downtown, dont la plateforme de distribution FUGA, intégrées à Virgin Music Group."
+          },
+          {
+            "type": "image",
+            "fichier": "majors-qui-controle-la-musique-aux-etats-unis-2.webp",
+            "alt": "Visuel The Mix « Pourquoi Universal grimpe » : environ +3,5 points en un an, en partie grâce au rachat des activités de Downtown",
+            "legende": "La progression d’Universal, dans notre carrousel.",
+            "credit": "Visuel : The Mix."
+          },
+          {
+            "type": "h2",
+            "texte": "Les indés pèsent plus que ça"
+          },
+          {
+            "type": "p",
+            "texte": "Attention : ces parts comptent tout ce que chaque major distribue, y compris des labels indépendants. Et beaucoup de labels indés passent par une major."
+          },
+          {
+            "type": "p",
+            "texte": "En comptant qui possède les labels, les indés pesaient plus de 38 % du marché en 2025, selon Billboard."
+          }
+        ],
+        "credits": [
+          "Sources : HITS (parts de marché 2026), Billboard (part des indépendants en 2025), Music Business Worldwide (Downtown et FUGA).",
+          "Visuels : The Mix."
+        ]
+      },
+      {
+        "slug": "acon-digital-analogue-precision-oversampling",
+        "rubrique": "Actu",
+        "titre": "Acon Digital promet la fin de l’oversampling. Vraiment ?",
+        "titre_pill": "Vraiment ?",
+        "date": "2026-12-27",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "Acon Digital dit avoir trouvé une alternative à l’oversampling, qui ferait moins de parasites et demanderait moins de calcul. Sur le papier, c’est prometteur, mais aucun test indépendant ne l’a encore vérifié.",
+        "image": "acon-digital-analogue-precision-oversampling-1.webp",
+        "image_alt": "L’interface de la Mix & Mastering Suite 2 d’Acon Digital, avec un analyseur de spectre et un bouton « Analogue Precision » en bas à droite",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "Le problème : l’aliasing"
+          },
+          {
+            "type": "p",
+            "texte": "Quand un plugin sature ou compresse un son, il crée des fréquences très aiguës. Celles qui dépassent reviennent dans ce qu’on entend, sous forme de petits parasites : c’est l’aliasing."
+          },
+          {
+            "type": "p",
+            "texte": "La solution actuelle, c’est l’oversampling : traiter le son en plus haute qualité, puis le ramener à la normale. Ça marche, mais ça demande beaucoup de calcul."
+          },
+          {
+            "type": "image",
+            "fichier": "acon-digital-analogue-precision-oversampling-2.webp",
+            "alt": "Visuel The Mix « Le problème » : l’aliasing et l’oversampling expliqués, avec l’analyseur de spectre de la Mix & Mastering Suite 2",
+            "legende": "L’aliasing et l’oversampling, dans notre carrousel.",
+            "credit": "Visuel : The Mix, avec une capture d’Acon Digital."
+          },
+          {
+            "type": "h2",
+            "texte": "La promesse"
+          },
+          {
+            "type": "p",
+            "texte": "Acon Digital annonce Analogue Precision, une technologie qui traite le son comme une courbe continue, à la manière d’un appareil analogique."
+          },
+          {
+            "type": "p",
+            "texte": "D’après la marque : moins d’aliasing, moins de calcul et des niveaux mesurés plus justement. Elle est intégrée à quatre plugins de sa Mix & Mastering Suite 2."
+          },
+          {
+            "type": "h2",
+            "texte": "Ce qui reste à vérifier"
+          },
+          {
+            "type": "p",
+            "texte": "Ce sont les promesses du fabricant. Pour l’instant, aucun test indépendant n’a été fait."
+          }
+        ],
+        "credits": [
+          "Source : Acon Digital.",
+          "Images : capture de la Mix & Mastering Suite 2, Acon Digital ; visuel The Mix."
+        ]
+      },
+      {
         "slug": "volume-i-un-milliard-pour-la-musique",
         "rubrique": "Actu",
         "titre": "Un milliard de dollars pour investir dans la musique",
