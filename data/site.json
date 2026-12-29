@@ -148,6 +148,115 @@
     "titre_section": "Articles",
     "liste": [
       {
+        "slug": "daft-punk-plusieurs-micros-giorgio-by-moroder",
+        "rubrique": "Anecdote",
+        "titre": "Pourquoi Daft Punk a utilisé plusieurs micros sur une seule voix",
+        "titre_pill": "seule voix",
+        "date": "2026-12-28",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "Pour la voix de Giorgio Moroder, Daft Punk a mis un micro par époque de sa vie. Presque personne n’entend la différence, sauf Thomas Bangalter.",
+        "image": "daft-punk-plusieurs-micros-giorgio-by-moroder-1.webp",
+        "image_alt": "Pochette de « Random Access Memories » de Daft Punk : deux moitiés de casque, argentée et dorée, sur fond noir",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "La session"
+          },
+          {
+            "type": "p",
+            "texte": "Pour « Giorgio by Moroder », Daft Punk enregistre trois heures d’interview de Giorgio Moroder, qui raconte sa vie de musicien."
+          },
+          {
+            "type": "p",
+            "texte": "En entrant dans la cabine, Moroder voit plusieurs micros et pense que ce sont des micros de secours."
+          },
+          {
+            "type": "h2",
+            "texte": "Un micro par décennie"
+          },
+          {
+            "type": "p",
+            "texte": "L’ingé Peter Franco lui explique : à gauche, un micro des années 60 ; au milieu, un des années 70 ; à droite, un micro récent."
+          },
+          {
+            "type": "p",
+            "texte": "L’idée de Thomas Bangalter : enregistrer chaque époque du récit avec un micro de cette époque."
+          },
+          {
+            "type": "image",
+            "fichier": "daft-punk-plusieurs-micros-giorgio-by-moroder-2.webp",
+            "alt": "Visuel The Mix « Un micro par décennie » : à gauche un micro des années 60, au milieu un des années 70, à droite un micro récent",
+            "legende": "Le principe, dans notre carrousel.",
+            "credit": "Visuel : The Mix."
+          },
+          {
+            "type": "h2",
+            "texte": "Qui entend la différence ?"
+          },
+          {
+            "type": "p",
+            "texte": "Bangalter admet que la plupart des gens ne l’entendront pas. Lui, si."
+          }
+        ],
+        "credits": [
+          "Sources : NPR (trois heures d’interview), Society (les explications de Peter Franco), Wikipédia (« Giorgio by Moroder »).",
+          "Pochette de « Random Access Memories » : Daft Punk / Columbia (2013), via Deezer.",
+          "Visuel : The Mix."
+        ]
+      },
+      {
+        "slug": "19-albums-102-singles-un-seul-jour",
+        "rubrique": "Actu",
+        "titre": "19 albums, 102 singles, un seul jour",
+        "titre_pill": "un seul jour",
+        "date": "2026-12-28",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "102 singles de rap français le même vendredi, et plus de 100 000 titres mis en ligne chaque jour dans le monde. Sortir ne suffit plus : il faut se faire écouter.",
+        "image": "19-albums-102-singles-un-seul-jour-1.webp",
+        "image_alt": "Visuel The Mix « Le déluge en chiffres » : titres mis en ligne par jour, de 20 000 en 2018 à environ 150 000 en 2026 (estimation)",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "Pourquoi le vendredi"
+          },
+          {
+            "type": "p",
+            "texte": "Le vendredi 11 décembre, le rap français a sorti 19 albums, 4 EP et 102 singles, selon le décompte INFO-RAP d’info-lux.com. Le site ne précise pas comment il a compté."
+          },
+          {
+            "type": "p",
+            "texte": "Depuis 2015, les sorties mondiales se font le vendredi : les classements et les playlists des plateformes se mettent à jour ce jour-là. Résultat, tout le monde sort le même jour."
+          },
+          {
+            "type": "image",
+            "fichier": "19-albums-102-singles-un-seul-jour-2.webp",
+            "alt": "Visuel The Mix « Pourquoi le vendredi » : la semaine de lundi à dimanche, avec le vendredi mis en avant pour les sorties, les classements et les playlists",
+            "legende": "Le vendredi, jour des sorties, dans notre carrousel.",
+            "credit": "Visuel : The Mix."
+          },
+          {
+            "type": "h2",
+            "texte": "Le déluge en chiffres"
+          },
+          {
+            "type": "p",
+            "texte": "Sur Spotify seul, 20 000 titres étaient mis en ligne chaque jour en 2018, puis 60 000 en 2021."
+          },
+          {
+            "type": "p",
+            "texte": "Toutes plateformes confondues, Luminate en compte 103 500 par jour en 2023 et 106 000 en 2025. Pour 2026, l’estimation monte à environ 150 000."
+          },
+          {
+            "type": "p",
+            "texte": "Il sort aujourd’hui plus de musique en un jour qu’en toute l’année 1989."
+          }
+        ],
+        "credits": [
+          "Sources : info-lux.com (INFO-RAP, sorties du 11 décembre 2026), Music Business Worldwide (Spotify, 2018 et 2021), Luminate (2023 et 2025), iMusician (estimation 2026), MusicRadar et Mixmag (comparaison avec 1989).",
+          "Visuels : The Mix."
+        ]
+      },
+      {
         "slug": "majors-qui-controle-la-musique-aux-etats-unis",
         "rubrique": "Actu",
         "titre": "Qui contrôle vraiment la musique aux États-Unis ?",
