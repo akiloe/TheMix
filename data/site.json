@@ -148,6 +148,201 @@
     "titre_section": "Articles",
     "liste": [
       {
+        "slug": "bandlab-studio-payant",
+        "rubrique": "Actu",
+        "titre": "BandLab : le studio devient payant le 22 janvier",
+        "titre_pill": "22 janvier",
+        "date": "2026-12-30",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "Le studio de BandLab ne sera plus gratuit à partir du 22 janvier. Pense à récupérer tes stems avant.",
+        "image": "bandlab-studio-payant-1.webp",
+        "image_alt": "Une main tient un téléphone où l’on voit le studio multipiste de BandLab, avec ses pistes de voix, de guitare, de basse et de piano",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "Ce qui change"
+          },
+          {
+            "type": "p",
+            "texte": "Dès le 22 janvier 2027, le studio de BandLab devient payant : il faut un abonnement Pro ou Max. Le Pro coûte 14,99 dollars par mois, hors promo."
+          },
+          {
+            "type": "p",
+            "texte": "L’offre gratuite continue, mais sans le studio. D’après l’aide de BandLab, le changement est déjà en place dans certaines régions et arrive ailleurs progressivement à partir du 22 janvier."
+          },
+          {
+            "type": "h2",
+            "texte": "Et pour toi ?"
+          },
+          {
+            "type": "p",
+            "texte": "Tes projets restent sauvegardés, et tu peux encore télécharger leurs mixdowns et leurs stems. Mais une collab demande que chaque collaborateur ait un abonnement."
+          },
+          {
+            "type": "h2",
+            "texte": "Quatre alternatives gratuites sur téléphone"
+          },
+          {
+            "type": "p",
+            "texte": "GarageBand (iPhone, iPad) : toute l’appli est gratuite."
+          },
+          {
+            "type": "p",
+            "texte": "Soundtrap (iPhone, Android) : l’offre gratuite a des sons et des fonctions limités."
+          },
+          {
+            "type": "p",
+            "texte": "Voloco (iPhone, Android) : pour poser ta voix sur une prod. En gratuit, tu as l’enregistrement, des effets de base et une seule couche de voix."
+          },
+          {
+            "type": "p",
+            "texte": "n-Track Studio (iPhone, Android) : 8 pistes gratuites, avec deux effets par piste."
+          },
+          {
+            "type": "image",
+            "fichier": "bandlab-studio-payant-2.webp",
+            "alt": "Visuel The Mix « Et pour toi ? » : quatre applis gratuites sur téléphone, GarageBand, Soundtrap, Voloco et n-Track Studio",
+            "legende": "Les alternatives gratuites sur téléphone, dans notre carrousel.",
+            "credit": "Visuel : The Mix."
+          }
+        ],
+        "credits": [
+          "Sources : BandLab (centre d’aide et blog) ; Soundtrap, Voloco et n-Track Studio (fiches App Store) ; Voloco et Zoundroom (comparatifs). Offres gratuites relevées le 27 décembre 2026.",
+          "Image de couverture : visuel officiel BandLab.",
+          "Visuels : The Mix."
+        ]
+      },
+      {
+        "slug": "focus-inge-mixedbyremy",
+        "rubrique": "Focus ingé",
+        "titre": "Focus sur MixedByRemy",
+        "titre_pill": "MixedByRemy",
+        "date": "2026-12-29",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "De la basse au mix de « Petit génie » : on ouvre la fiche de MixedByRemy, ingé mix pour Franglish et Imen Es.",
+        "image": "focus-inge-mixedbyremy-1.webp",
+        "image_alt": "Visuel The Mix sur MixedByRemy, avec la pochette de « Génération impolie » : Franglish et KeBlack assis, entourés de gens qui leur tendent des billets et des papiers",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "De la basse au studio Météore"
+          },
+          {
+            "type": "p",
+            "texte": "Bassiste de base, il tombe par hasard dans le métier d’ingénieur en rencontrant Jérémie Tuil, ingénieur du son."
+          },
+          {
+            "type": "p",
+            "texte": "Il commence sa carrière au studio Météore, où il apprend les secrets du mixage et de l’enregistrement. Il y reste 7 ans et collabore avec Annabel, Lacrim, Niro et d’autres."
+          },
+          {
+            "type": "h2",
+            "texte": "Imen Es, puis Franglish"
+          },
+          {
+            "type": "p",
+            "texte": "Il est l’un des acteurs de la rapide percée d’Imen Es. C’est grâce à elle que commence sa collaboration avec Franglish."
+          },
+          {
+            "type": "p",
+            "texte": "Il exerce aujourd’hui depuis son propre studio, à Paris."
+          },
+          {
+            "type": "h2",
+            "texte": "Son palmarès"
+          },
+          {
+            "type": "p",
+            "texte": "Il signe le mix de « Petit génie » de Jungeli, avec Imen Es, Alonzo, Abou Debeing et Lossa, single de diamant."
+          },
+          {
+            "type": "p",
+            "texte": "Côté singles, il y a aussi « Position » de Franglish et « 1ère fois » d’Imen Es avec Alonzo, tous les deux singles de diamant."
+          },
+          {
+            "type": "p",
+            "texte": "Côté albums : « 16 » de Wejdene, disque de platine, et « Prime » de Franglish, disque d’or."
+          },
+          {
+            "type": "p",
+            "texte": "Parmi ses crédits récents : « Génération impolie » de Franglish et KeBlack (2025) et l’album « EX-VOTO » de Kalash (2026)."
+          },
+          {
+            "type": "h2",
+            "texte": "Sa fiche d’ingé"
+          },
+          {
+            "type": "p",
+            "texte": "En carrière depuis 2010. Spécialité : mix. DAW favori : Pro Tools HDX. Interface audio : Avid HD I/O. Enceintes de monitoring : NS10 et Focal Trio BE."
+          },
+          {
+            "type": "p",
+            "texte": "Ses trois plugins favoris : Oxford EQ, API Vision Channel Strip et Kush Audio Clariphonic."
+          },
+          {
+            "type": "image",
+            "fichier": "focus-inge-mixedbyremy-2.webp",
+            "alt": "Les trois plugins favoris de MixedByRemy : les interfaces d’Oxford EQ, d’API Vision Channel Strip et de Kush Audio Clariphonic",
+            "legende": "Les trois plugins favoris de MixedByRemy, dans notre carrousel.",
+            "credit": "Visuel : The Mix. Captures des plugins : via YouTube."
+          }
+        ],
+        "credits": [
+          "Certifications : SNEP, via Wikipédia.",
+          "Pochette de « Génération impolie » : Franglish et KeBlack / Lutece Music, via Deezer.",
+          "Visuels : The Mix."
+        ]
+      },
+      {
+        "slug": "spotify-cdj-3000x-cle-usb",
+        "rubrique": "Actu",
+        "titre": "Le DJ peut-il se passer de sa clé USB ?",
+        "titre_pill": "sa clé USB",
+        "date": "2026-12-29",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "Spotify se lit maintenant directement sur le CDJ-3000X. Mais pour un set en club, garde ta clé USB.",
+        "image": "spotify-cdj-3000x-cle-usb-1.webp",
+        "image_alt": "La platine CDJ-3000X d’AlphaTheta sur fond noir, avec une forme d’onde affichée à l’écran",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "Ce qui change"
+          },
+          {
+            "type": "p",
+            "texte": "Depuis la mise à jour du 10 décembre, le CDJ-3000X d’AlphaTheta lit Spotify directement, sans ordinateur."
+          },
+          {
+            "type": "p",
+            "texte": "Il faut un abonnement Premium et une connexion internet. Les titres disponibles varient selon le pays et le catalogue."
+          },
+          {
+            "type": "image",
+            "fichier": "spotify-cdj-3000x-cle-usb-2.webp",
+            "alt": "Visuel The Mix « Ce qui change » : le logo Spotify à côté de la platine CDJ-3000X vue de dessus",
+            "legende": "Spotify arrive sur le CDJ-3000X, dans notre carrousel.",
+            "credit": "Visuel : The Mix."
+          },
+          {
+            "type": "h2",
+            "texte": "Le piège"
+          },
+          {
+            "type": "p",
+            "texte": "Selon l’aide de Spotify, l’intégration est réservée à un usage personnel et non commercial. Les clubs, les événements publics et les lives n’en font pas partie."
+          },
+          {
+            "type": "p",
+            "texte": "Et sans réseau, ou si un titre est retiré du catalogue, c’est ton set qui change. Pour un set payé, la clé USB reste ta sécurité."
+          }
+        ],
+        "credits": [
+          "Sources : AlphaTheta (mise à jour du CDJ-3000X du 10 décembre 2026), Spotify (page d’aide sur les logiciels de DJ), WERSM et Beatpass (annonce de Spotify).",
+          "Images de la platine : visuels officiels AlphaTheta. Logo : Spotify.",
+          "Visuels : The Mix."
+        ]
+      },
+      {
         "slug": "daft-punk-plusieurs-micros-giorgio-by-moroder",
         "rubrique": "Anecdote",
         "titre": "Pourquoi Daft Punk a utilisé plusieurs micros sur une seule voix",
