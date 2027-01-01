@@ -148,6 +148,55 @@
     "titre_section": "Articles",
     "liste": [
       {
+        "slug": "umbrella-rihanna-boucle-garageband",
+        "rubrique": "Anecdote",
+        "titre": "« Umbrella » : un Grammy avec une boucle GarageBand",
+        "titre_pill": "GarageBand",
+        "date": "2026-12-31",
+        "auteur": "La rédaction de The Mix",
+        "chapo": "D’après MusicRadar, la batterie d’« Umbrella » vient d’une boucle livrée avec GarageBand. Le son d’usine n’a pas empêché le Grammy.",
+        "image": "umbrella-rihanna-boucle-garageband-1.webp",
+        "image_alt": "Pochette du single « Umbrella » de Rihanna feat. Jay-Z : Rihanna debout près d’une piscine, un parapluie noir renversé à la main, devant une gerbe d’eau",
+        "corps": [
+          {
+            "type": "h2",
+            "texte": "La boucle"
+          },
+          {
+            "type": "p",
+            "texte": "Selon MusicRadar, la batterie d’« Umbrella » (2007) est une version renforcée de Vintage Funk Kit 03, une boucle livrée avec GarageBand."
+          },
+          {
+            "type": "p",
+            "texte": "Ralentis-la vers 90 BPM : tu reconnais le morceau."
+          },
+          {
+            "type": "image",
+            "fichier": "umbrella-rihanna-boucle-garageband-2.webp",
+            "alt": "Visuel The Mix « La boucle » : le texte sur Vintage Funk Kit 03, au-dessus d’un ordinateur portable où GarageBand est ouvert",
+            "legende": "La boucle, dans notre carrousel.",
+            "credit": "Visuel : The Mix. Image de GarageBand : Apple."
+          },
+          {
+            "type": "h2",
+            "texte": "En studio"
+          },
+          {
+            "type": "p",
+            "texte": "Tricky Stewart pose des accords sur la boucle. The-Dream entre en studio, et le mot « umbrella » lui vient tout de suite."
+          },
+          {
+            "type": "p",
+            "texte": "Écrit d’abord pour Britney Spears, le titre finit n° 1 du Billboard Hot 100, avec un Grammy."
+          }
+        ],
+        "credits": [
+          "Sources : MusicRadar (la boucle Vintage Funk Kit 03), Micro-Chop et Blender (la session, Britney Spears, le Grammy et le Hot 100).",
+          "Pochette du single « Umbrella » : Rihanna / Def Jam (2007), via Deezer.",
+          "Visuel : The Mix. Image de GarageBand : visuel officiel Apple."
+        ]
+      },
+      {
         "slug": "bandlab-studio-payant",
         "rubrique": "Actu",
         "titre": "BandLab : le studio devient payant le 22 janvier",
